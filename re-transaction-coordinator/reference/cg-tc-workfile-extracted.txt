@@ -1,0 +1,297 @@
+
+================================================================================
+SHEET: Processing Checklist (90 rows x 8 cols)
+================================================================================
+Row 2: CONTRACT TO CLOSING CHECKLIST | Requested/Started | Completed | N/A | EXPECTED DEADLINES | POC | COMMENTS | TC Notes
+Row 3: Initial Audit
+Row 4: Conduct Initial Audit | False | False | False | 1 hour from receipt | TC
+Row 5: Clarify Items as needed with Acquisitons to prepare for Seller Intro | False | False | False | 1 hour from receipt | TC/Acq
+Row 6: Initial Processing
+Row 7: Check Folders and Working files are auto created | False | False | 1 hour from receipt | TC
+Row 8: Make Introductions | False | False | False | 1 hour from receipt | TC
+Row 9: Make a Seller Intro Call | False | False | False | w/in 1 business day | TC/Seller
+Row 10: Make a Seller Intro Email | False | False | w/in 1 business day | TC/Seller | send after phone call
+Row 11: Make a New Title Order | False | False | w/in 1 business day | TC/Title
+Row 12: Make a New Title Company Intro (NEW Title Company) | False | False | w/in 1 business day | TC/Title | applicable if closing with a new title company
+Row 13: Gather pertinent documents
+Row 14: Original Sales Contract | False | False | False | upfront | TC
+Row 15: Assignment Contract  or Double Close Contract | False | False | False | as soon as buyer is found | TC | applicable if assignment or double close
+Row 16: Seller TRID letter for Title and Applications | False | False | False | client specific | TC/Seller
+Row 17: IF LEASED:
+Row 18: Leases | False | False | False | contract specific | TC/Seller
+Row 19: Rent Rolls | False | False | False | contract specific | TC/Seller
+Row 20: Tenant Information | False | False | False | contract specific | TC/Seller
+Row 21: Initial Application | False | False | False | contract specific | TC/Seller
+Row 22: HAP docs (Section8) and Caseworker Email | False | False | False | contract specific | TC/Seller
+Row 23: Track all deadlines and Add to Calendar | False | False | TC | Deadline Views for all active files
+Row 24: If LEASED: Deadline for Seller to Submit all tenant info | False | False | contract specific | TC
+Row 25: Inspection Period | False | False | contract specific | TC
+Row 26: Earnest Money | False | False | False | contract specific | TC | default to 3 days from acceptance
+Row 27: Title receipt | False | False | False | contract specific | TC
+Row 28: Closing date | False | False | False | contract specific | TC
+Row 29: Earnest Money
+Row 30: Send Earnest Money Reminder | False | False | False | everyday | TC/Buyer
+Row 31: Verifying earnest money deposit | False | False | False | contract specific | TC/Buyer and Title
+Row 32: Confirm Earnest Money Receipt | False | False | False | once EMD is confirmed | TC/Title
+Row 33: Inspections
+Row 34: Verify what kind of inspection is needed | False | False | False | immediately | TC
+Row 35: Set Walkthrough if one has not been assigned | False | False | False | w/in 48hrs of ratification | TC/Seller, Inspector, Buyer | If not local, utilize Velocity REO
+Row 36: Send an Inspection Confirmation email | False | False | once scheduled | TC/Seller, Inspector, Buyer | dependent on client; NOTE: separate emails for Buyer and Seller
+Row 37: Schedule calendar and send email reminder | False | False | 1.5 hrs before walkthru | TC/Seller, Inspector, Buyer
+Row 38: Get inspection results and Review Pictures | False | False | False | once available | TC/Inspector
+Row 39: Confirm the Exit Strategy | False | False | False | once available | TC
+Row 40: If Wholesaling, prepare Dispo Packet and Send to Dispo Team | False | False | False | once available | TC | if wholesaling
+Row 41: If Listing, fill out and send the form to the listing agent | False | False | False | once available | TC/Agent | send the form to  admin@ipicrealty.com
+Row 42: Send walkthrough result email | False | False | once result is received | TC/Seller | dependent on client
+Row 43: Disposition
+Row 44: Schedule Buyer walkthroughs, as needed | False | False | client specific | TC/Seller, Buyer | include Lender if theres a lender
+Row 45: Communicate with Sales team to get dispo status updates | False | False | client specific | TC/Dispo | on the 10th day, confirm if buyer is found
+Row 46: If buyer is found, TC receives notification and details from Dispo | False | False | client specific | Dispo to TC
+Row 47: Prepare the Assignment/Double Close Contract and send for signature | False | False | client specific | TC
+Row 48: Send a copy of the Assignment to the Title Company | False | False | False | client specific | TC
+Row 49: Introduce yourself to Buyer | False | False | if not yet done at onset | TC/Buyer | also make a phone call
+Row 50: Send Title-Lender Intro | False | False | client specific | TC/Title and Lender | if the buyer is using a lender
+Row 51: If cancellation is needed | False | False | client specific | Client to TC | after renogotiating, if applicable
+Row 52: Prepare the cancellation document and send for signature | False | False | client specific | TC
+Row 53: Save a copy of the executed file in the Drive + CRM | False | False | client specific | TC
+Row 54: Seller is contacted | False | False | False | client specific | TC
+Row 55: Send a copy to Seller + Title | False | False | client specific | TC
+Row 56: If amendment is needed, TC receives details from Acq | False | False | client specific | Acq to TC
+Row 57: Prepare the amendment and send for signature | False | False | client specific | TC
+Row 58: Save a copy of the executed file in the Drive + CRM | False | False | client specific | TC
+Row 59: Send a copy to Seller + Title | False | False | client specific | TC
+Row 60: Pre-closing
+Row 61: Send all relevant documents to Title | False | False | False | as soon as available | TC/Title
+Row 62: Follow up on title commitment | False | False | False | 3-10 days from request | TC/Title | applicable if we are representing the buyer side only
+Row 63: Receive and Review Title Commitment and confirm Clearance to Close. | False | False | False | as soon as available | TC/Title
+Row 64: If not cleared, coordinate with parties until we get Clear to Close. | False | False | False | as soon as available | TC/Title and Seller
+Row 65: Schedule final walkthrough, if applicable | False | False | False | client specific | TC/Seller and Buyer
+Row 66: Review Private Money Lender Checklist | False | False | False | client specific | TC/Title and Lender | applicable if any of the parties are using a lender
+Row 67: Review the Tenant Checklist | False | False | False | once we get clear to close | TC | applicable if the property has a tenant
+Row 68: Closing
+Row 69: Request for a copy of the Preliminary ALTA/HUD | False | False | 3 days before closing | TC/Title
+Row 70: Conduct a Closing Statement Review | False | False | 3 days before closing | TC
+Row 71: Request revisions/changes if errors are found in closing statements | False | False | False | immediately | TC/Title
+Row 72: Send copy of ALTA/HUD to Client for approval | False | False | False | immediately | TC
+Row 73: Send copy to Buyer | False | False | False | once approved | TC
+Row 74: Confirm title's closing availability | False | False | False | once approved | TC/Title
+Row 75: Verify Buyer and Seller's Closing availability | False | False | False | once approved | TC/Buyer and Seller
+Row 76: Coordinate Mobile Notary and Courier Service, if necessary | False | False | False | before closing | Courier Svc | if seller/buyer is unable to physically close
+Row 77: Add Closing Date and Time with a 1 day alert and 1hr alert to calendar and send email reminder when appointment is set | False | False | 1 day and 1 hr before closing | all | NOTE: separate emails for Buyer and Seller
+Row 78: Send a Closing Reminder to Buyer | False | False | day of closing | TC/Buyer
+Row 79: Send a Closing Reminder to Seller | False | False | False | day of closing | TC/Seller
+Row 80: Post Closing
+Row 81: Confirm if Closed and Funded | False | False | False | 3PM day of closing | TC/Title
+Row 82: Request copy of final ALTA/HUD and save copy in CRM + Drive | False | False | False | day of closing | TC/Title
+Row 83: Confirm wire amount with Client | False | False | False | once closed and funded | Client
+Row 84: Confirm if seller is qualified for a satisfaction review | False | False | False | TC/Client | Temporary process, as we get acclimated, we will determine if seller is good for review
+Row 85: Send email to End Buyer/PM | False | False | False | day of closing | TC/Buyer
+Row 86: Send email to Caseworker | False | False | False | day of closing | Caseworker
+Row 87: Make a Seller Closing Call | False | False | False | once closed and funded | TC/Seller | for Section 8 tenant; resend til acknowledged
+Row 88: Send a Seller Closing Email | False | False | False | once closed and funded | TC/Seller
+Row 89: If Keeping, call to transfer and turn on Utilities. | False | False | False | after closing | TC | for properties we are keeping or rehabbing
+Row 90: Update CRM, Property Folders and any applicable Internal Spreadsheets | False | False | False | after closing | TC
+
+================================================================================
+SHEET: Construction Checklist (48 rows x 8 cols)
+================================================================================
+Row 2: CONSTRUCTION CHECKLIST | Requested/Started | Completed | N/A | EXPECTED DEADLINES | POC | COMMENTS | NOTES
+Row 3: Tenant Move Out Notification from Property Mgt
+Row 4: Schedule Field Mgr walkthrough | False | False | False | 1 week before tenant move-out | POC name
+Row 5: Request for the ff: | POC name
+Row 6: Lock Change | False | False | False | after tenant move-out | POC name
+Row 7: Grass Cut | False | False | False | after tenant move-out | POC name
+Row 8: Clean Out Request | False | False | False | after tenant move-out | POC name
+Row 9: Construction Preparation (Pre-Closing)
+Row 10: Schedule Site Walkthrough for SOW | False | False | False | w/in 48hrs of notification | POC name
+Row 11: Confirm SOW has been created | False | False | False | once walkthrough is done | POC name
+Row 12: Confirm the rehab budget | False | False | False | 1 week before Closing | POC name
+Row 13: Confirm construction funding | False | False | False | 1 week before Closing | POC name
+Row 14: Build Materials List | False | False | False | 1 week before Closing | POC name
+Row 15: For New Acquisitions | POC name
+Row 16: Receive email from TC confirming deal is closed and funded (hand-off) | False | False | False | Closing Date | POC name
+Row 17: Receive confirmation from TC on Keys Availability | False | False | False | Closing Date | POC name
+Row 18: Confirm status of Utility Companies | False | False | False | Closing Date | POC name
+Row 19: Gas | False | False | False | Closing Date | POC name
+Row 20: Water | False | False | False | Closing Date | POC name
+Row 21: Electric | False | False | False | Closing Date | POC name
+Row 22: Construction Preparation (Post-Closing)
+Row 23: Update Systems | False | False | False | after closing | POC name
+Row 24: Confirm the Trades Needed | False | False | False | after closing | POC name
+Row 25: Collect Bids and Send for Approval | False | False | False | after closing | POC name
+Row 26: Confirm Vendor Assignment | False | False | False | after closing | POC name
+Row 27: Confirm Utilities are Turned On | False | False | False | after closing | POC name
+Row 28: Confirm Property Access | False | False | False | after closing | POC name
+Row 29: CONSTRUCTION
+Row 30: Weekly Items | False | False | client specifiic | POC name
+Row 31: Monitor Weekly Site Visits | False | False | client specifiic | POC name
+Row 32: Monitor Home Depot Purchases | False | False | client specifiic | POC name
+Row 33: Ensure vendor payouts are facilitated | False | False | False | client specifiic | POC name
+Row 34: Send a weekly progress report to all Stakeholders | False | False | client specifiic | POC name
+Row 35: When Indiv Vendor Work is Done | False | False | client specifiic | POC name
+Row 36: Schedule a Site Visit to check on the work done | False | False | False | client specifiic | POC name
+Row 37: Facilitate Final payout | False | False | False | client specifiic | POC name
+Row 38: Update Systems accordingly | False | False | False | client specifiic | POC name
+Row 39: WHEN OVERALL PROJECT IS DONE
+Row 40: Order Inspection/s | False | False | False | client specifiic | POC name
+Row 41: Fill out Occupancy Inspection Application for 1st request. Re-order Occupancy Inspection if Previously Failed | False | False | False | client specifiic | POC name
+Row 42: Order Section 8 Inspection | False | False | False | client specifiic | POC name
+Row 43: Confirm Inspection date and add to Project Calendar | False | False | False | client specifiic | POC name
+Row 44: Schedule Final Site Visit | False | False | False | client specifiic | POC name
+Row 45: Schedule Final Clean UP | False | False | False | client specifiic | POC name
+Row 46: If we are Listing/Selling, assist in Listing/Marketing Preparations | False | False | False | client specifiic | POC name
+Row 47: If we are keeping as Rental, endorse to Property Mgt | False | False | False | client specifiic | POC name
+Row 48: Update the CRM and Project Tracker. | False | False | False | client specifiic | POC name
+
+================================================================================
+SHEET: Trades Needed (28 rows x 7 cols)
+================================================================================
+Row 2: REHAB WORK LIST | Needed? | Completed? | N/A | EXPECTED DEADLINES | POC | COMMENTS
+Row 3: Tenant Move Out
+Row 4: Lock Change | False | False | False | POC name
+Row 5: Grass Cut | False | False | False | POC name
+Row 6: Clean Out Request | False | False | False | POC name
+Row 7: Trades Needed
+Row 8: Permits | False | False | False | POC name
+Row 9: Exterior Work | False | False | False | POC name
+Row 10: Roofing | False | False | False | POC name
+Row 11: Electrical - Permit Needed | False | False | False | POC name
+Row 12: Electrical - Permit NOT Needed | False | False | False | POC name
+Row 13: Plumbing - Permit Needed | False | False | False | POC name
+Row 14: Plumbing - Permit NOT Needed | False | False | False | POC name
+Row 15: HVAC - Permit Needed | False | False | POC name
+Row 16: HVAC - Permit NOT Needed | False | False | False | POC name
+Row 17: Granite | False | False | POC name
+Row 18: Kitchen Cabinets | False | False | POC name
+Row 19: Paint | False | False | False | POC name
+Row 20: Refinish Hardwood Floors | False | False | False | POC name
+Row 21: New Flooring Install | False | False | False | POC name
+Row 22: Inspection Punch List | False | False | False | POC name
+Row 23: Move in Market Tenant Punch list | False | False | False | POC name
+Row 24: Move in Section 8 Tenant Punch list | False | False | POC name
+Row 25: Rehab Grade Punch List | False | False | POC name
+Row 26: Appliances | False | False | POC name
+Row 27: Landscaping | False | False | POC name
+Row 28: Final Clean Up | False | False | POC name
+
+================================================================================
+SHEET: Questions for Seller (31 rows x 5 cols)
+================================================================================
+Row 1: QUESTIONS | YES | NO | NUMBER | NOTES
+Row 2: Are you the only owner? | False | False
+Row 3: Is there a mortgage on the property? If so, how much is owed? | False | False
+Row 4: Confirm # of Bedrooms | False | False
+Row 5: Confirm # of Bathrooms | False | False
+Row 6: Confirm Occupancy | False | False
+Row 7: If Leased, will the tenants be staying on the property or will they be moving out? | False | False
+Row 8: Are you aware of any liens against the property? 
+Outstanding water, gas or electricity bills? | False | False
+Row 9: If we’re able close sooner, are open that? | False | False
+Row 11: If VACANT
+Row 12: When is the best time to get in? | False | False
+Row 13: Is there a lockbox on the property? | False | False
+Row 14: Schedule the walkthrough
+Row 16: If Tenant Occupied
+Row 17: How much are they paying in rent? | False | False
+Row 18: Are they paying on time? | False | False
+Row 19: How do they pay? | False | False
+Row 20: Is there a deposit? | False | False
+Row 21: Are you holding a Deposit and/or Last Month's rent? | False | False
+Row 22: Have you notified them that the property is for sale? When?(Verbal or Written) | False | False
+Row 23: When is the best time to go to the property? | False | False
+Row 24: Confirm the Tenant's Exit | False | False
+Row 25: Remind Seller of copies of leases, agreements, etc ASAP | False | False
+Row 26: Schedule the walkthrough | False | False
+Row 28: Others
+Row 29: Set expectations that we might need to schedule additional walkthroughs/final walkthrough. | False | False
+Row 30: Set expectations on other documents needed back from seller for title (ie, TRID/Seller Letter, Payoff Letter) | False | False
+Row 31: Set expectations that you will send an email after the call | False | False
+
+================================================================================
+SHEET: Contract Info (1015 rows x 29 cols)
+================================================================================
+Row 1: - | Notes | Assignment/Double Close Contract Information | Notes | POINTS TO DATABASE TAB OF TRANSACTION DATABASE
+Row 2: Property Address | Contract Date | 1. Fill out a New Transaction Log  -> | New Transaction Log Form
+Row 3: Property Type | End Buyer Name | 2. Manually input Property Address to populate available data from the Database
+Row 4: Seller Name | End Buyer Phone | 4. If error shows after inputting address, click the cell and "Allow Access" to file.
+Row 5: Seller Phone Number | End Buyer Email | 5. Manually update other non-gray cells, as needed.
+Row 6: Seller Email Information | Lender Information | 6. If new info needs to be updated in gray cells, update in Database -> | Database
+Row 7: Seller Mailing Address | Lender Phone
+Row 8: Buyer Name | Lender Email
+Row 9: Buyer Phone Number | JV Partner
+Row 10: Buyer Email Information | Phone Number
+Row 11: Purchase Price | Email Information
+Row 12: Earnest Money Amount | JV Payment
+Row 13: Earnest Money Deadline | Assignment Fee to End Buyer
+Row 14: Inspection Deadline | Total Selling Price to End Buyer
+Row 15: Contract Closing Date | Expected Profit from Deal
+Row 16: Contract Ratification Date
+Row 17: Additional Terms | Title Company Info
+Row 18: Exit Strategy | Closing Title Company
+Row 19: Current Occupancy Status | Processor
+Row 20: Tenant Information | Phone Number
+Row 21: Tenant Name | Email Address
+Row 22: Tenant Phone # | Company Address
+Row 23: Tenant Email
+Row 24: Lease Information
+Row 25: Lease Terms
+Row 26: Least Start Date
+Row 27: Lease End Date
+Row 28: Date of month due
+Row 29: Security Deposit Amount
+Row 30: Monthly Rent
+Row 31: Section 8 Portion
+Row 32: Tenant Portion
+Row 33: Other Fees
+Row 34: Additional Terms
+
+================================================================================
+SHEET: Dispo Info (1003 rows x 26 cols)
+================================================================================
+Row 1: Dispo Packet Info
+Row 2: Property Address | 1. Fill out the required Marketing details on the template
+Row 3: Property Type | 2. Send to the Marketing team
+Row 4: Current Occupancy Status
+Row 5: Occupancy Status at closing
+Row 6: Bathroom Count
+Row 7: Bedroom Count
+Row 8: Actual Rent/Rent Estimate
+Row 9: Lease Terms
+Row 10: Lease end date
+Row 11: Already Completed Rehab | <what was recently upgraded?>
+Row 12: Scope of Work | <what work needs to be done?>
+Row 13: Estimate Repair Cost
+Row 14: Full Picture Gallery | link to photos
+Row 15: Analyzer | attached
+Row 17: Closing Title Company
+Row 18: Closing Date
+
+================================================================================
+SHEET: New Title Order (1005 rows x 26 cols)
+================================================================================
+Row 1: New Title Order | Once Contract is Assigned
+Row 2: Property Address | Property Address | 1. Fill out the required details on the template
+Row 3: Contract Closing Date | Buyer Name | 2. Send to the Title Company
+Row 4: Buyer Phone Number
+Row 5: Occupancy Status | Buyer Email Address
+Row 6: Tenant In Place (Y/N) | N | Buyer Notes
+Row 7: Tenant Security Deposit | Total Purchase Price
+Row 8: Tenant Monthly Rent
+Row 9: Assignment fee
+Row 10: Seller Name | Amount due to JV Partner
+Row 11: Seller Phone Number
+Row 12: Seller Email Information
+Row 14: Buyer Name
+Row 15: Buyer Phone Number
+Row 16: Buyer Email Address
+Row 17: Buyer Notes
+Row 19: JV Partner | <<<<< | COPY IF JV PARTNER IS INVOLVED
+Row 20: Phone Number
+Row 21: Email Information
+Row 22: Due to JV Partner
+Row 24: Attached Documents | False
+Row 25: TRID Seller Info Letter | False
+Row 26: Original Purchase and Sales Contract | False
+Row 27: JV Agreement | False
+Row 28: Lease/Estoppel Agreement | False
+Row 29: Rent Roll Ledger | False

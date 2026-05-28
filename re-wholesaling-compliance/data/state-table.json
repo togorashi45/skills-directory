@@ -1,0 +1,532 @@
+{
+  "generated": "2026-03-23",
+  "states": {
+    "IL": {
+      "name": "Illinois",
+      "zone": "red",
+      "zone_since": "2024-06-01",
+      "summary": "License required for >1 deal/year",
+      "active_bills": [],
+      "laws_in_effect": [
+        "SB 1872 (2023)"
+      ],
+      "enforcement_actions": [],
+      "last_updated": "2026-03-23",
+      "sources": [
+        "web_scrape",
+        "legiscan"
+      ]
+    },
+    "KY": {
+      "name": "Kentucky",
+      "zone": "red",
+      "zone_since": "2024-01-01",
+      "summary": "License required to market equitable interest",
+      "active_bills": [],
+      "laws_in_effect": [
+        "HB 62"
+      ],
+      "enforcement_actions": [],
+      "last_updated": "2026-03-23",
+      "sources": [
+        "web_scrape"
+      ]
+    },
+    "SC": {
+      "name": "South Carolina",
+      "zone": "red",
+      "zone_since": "2023-01-01",
+      "summary": "Unlicensed wholesaling effectively banned via AG enforcement",
+      "active_bills": [],
+      "laws_in_effect": [],
+      "enforcement_actions": [
+        "AG enforcement actions ongoing"
+      ],
+      "last_updated": "2026-03-23",
+      "sources": [
+        "web_scrape"
+      ]
+    },
+    "OK": {
+      "name": "Oklahoma",
+      "zone": "red",
+      "zone_since": "2024-01-01",
+      "summary": "Prohibited under Predatory RE Wholesaler Prohibition Act + SB 1075. Active enforcement.",
+      "active_bills": [],
+      "laws_in_effect": [
+        "Predatory RE Wholesaler Prohibition Act",
+        "SB 1075"
+      ],
+      "enforcement_actions": [
+        "Active enforcement"
+      ],
+      "last_updated": "2026-03-23",
+      "sources": [
+        "web_scrape",
+        "legiscan"
+      ]
+    },
+    "AZ": {
+      "name": "Arizona",
+      "zone": "red",
+      "zone_since": "2023-06-01",
+      "summary": "License required to market properties \u2014 RE Dept enforcement",
+      "active_bills": [],
+      "laws_in_effect": [],
+      "enforcement_actions": [
+        "RE Dept enforcement"
+      ],
+      "last_updated": "2026-03-23",
+      "sources": [
+        "web_scrape"
+      ]
+    },
+    "NY": {
+      "name": "New York",
+      "zone": "red",
+      "zone_since": "2020-01-01",
+      "summary": "Attorney-only closings, heavy AG enforcement. Effectively prohibited.",
+      "active_bills": [],
+      "laws_in_effect": [
+        "RE Law - attorney closing requirement"
+      ],
+      "enforcement_actions": [
+        "AG enforcement ongoing"
+      ],
+      "last_updated": "2026-03-23",
+      "sources": [
+        "web_scrape"
+      ]
+    },
+    "MD": {
+      "name": "Maryland",
+      "zone": "yellow",
+      "zone_since": "2024-01-01",
+      "summary": "Written disclosure mandatory",
+      "active_bills": [],
+      "laws_in_effect": [
+        "HB 124",
+        "SB 160"
+      ],
+      "enforcement_actions": [],
+      "last_updated": "2026-03-23",
+      "sources": [
+        "web_scrape",
+        "legiscan"
+      ]
+    },
+    "OH": {
+      "name": "Ohio",
+      "zone": "yellow",
+      "zone_since": "2024-01-01",
+      "summary": "Bold-faced disclosure + cancellation rights required",
+      "active_bills": [],
+      "laws_in_effect": [
+        "SB 155"
+      ],
+      "enforcement_actions": [],
+      "last_updated": "2026-03-23",
+      "sources": [
+        "web_scrape",
+        "legiscan"
+      ]
+    },
+    "CT": {
+      "name": "Connecticut",
+      "zone": "yellow",
+      "zone_since": "2026-07-01",
+      "summary": "Registration required \u2014 effective July 2026",
+      "active_bills": [
+        "HB 7287"
+      ],
+      "laws_in_effect": [],
+      "enforcement_actions": [],
+      "last_updated": "2026-03-23",
+      "sources": [
+        "web_scrape",
+        "legiscan"
+      ]
+    },
+    "ND": {
+      "name": "North Dakota",
+      "zone": "yellow",
+      "zone_since": "2025-01-01",
+      "summary": "New disclosure regulation passed 2025",
+      "active_bills": [],
+      "laws_in_effect": [
+        "2025 disclosure requirement"
+      ],
+      "enforcement_actions": [],
+      "last_updated": "2026-03-23",
+      "sources": [
+        "web_scrape"
+      ]
+    },
+    "TN": {
+      "name": "Tennessee",
+      "zone": "yellow",
+      "zone_since": "2025-01-01",
+      "summary": "Rules clarified in 2025 \u2014 disclosure required",
+      "active_bills": [],
+      "laws_in_effect": [
+        "2025 wholesaling rules"
+      ],
+      "enforcement_actions": [],
+      "last_updated": "2026-03-23",
+      "sources": [
+        "web_scrape"
+      ]
+    },
+    "TX": {
+      "name": "Texas",
+      "zone": "green",
+      "summary": "Legal, minimal restrictions",
+      "active_bills": [],
+      "laws_in_effect": [],
+      "enforcement_actions": [],
+      "last_updated": "2026-03-23"
+    },
+    "FL": {
+      "name": "Florida",
+      "zone": "green",
+      "summary": "Legal, minimal restrictions",
+      "active_bills": [],
+      "laws_in_effect": [],
+      "enforcement_actions": [],
+      "last_updated": "2026-03-23"
+    },
+    "GA": {
+      "name": "Georgia",
+      "zone": "green",
+      "summary": "Legal, minimal restrictions",
+      "active_bills": [],
+      "laws_in_effect": [],
+      "enforcement_actions": [],
+      "last_updated": "2026-03-23"
+    },
+    "CO": {
+      "name": "Colorado",
+      "zone": "green",
+      "summary": "Legal, minimal restrictions",
+      "active_bills": [],
+      "laws_in_effect": [],
+      "enforcement_actions": [],
+      "last_updated": "2026-03-23"
+    },
+    "NC": {
+      "name": "North Carolina",
+      "zone": "green",
+      "summary": "Legal, minimal restrictions",
+      "active_bills": [],
+      "laws_in_effect": [],
+      "enforcement_actions": [],
+      "last_updated": "2026-03-23"
+    },
+    "MI": {
+      "name": "Michigan",
+      "zone": "green",
+      "summary": "Legal, minimal restrictions",
+      "active_bills": [],
+      "laws_in_effect": [],
+      "enforcement_actions": [],
+      "last_updated": "2026-03-23"
+    },
+    "PA": {
+      "name": "Pennsylvania",
+      "zone": "green",
+      "summary": "Legal, minimal restrictions",
+      "active_bills": [],
+      "laws_in_effect": [],
+      "enforcement_actions": [],
+      "last_updated": "2026-03-23"
+    },
+    "VA": {
+      "name": "Virginia",
+      "zone": "green",
+      "summary": "Legal, minimal restrictions",
+      "active_bills": [],
+      "laws_in_effect": [],
+      "enforcement_actions": [],
+      "last_updated": "2026-03-23"
+    },
+    "WI": {
+      "name": "Wisconsin",
+      "zone": "green",
+      "summary": "Legal, minimal restrictions",
+      "active_bills": [],
+      "laws_in_effect": [],
+      "enforcement_actions": [],
+      "last_updated": "2026-03-23"
+    },
+    "MO": {
+      "name": "Missouri",
+      "zone": "green",
+      "summary": "Legal, minimal restrictions",
+      "active_bills": [],
+      "laws_in_effect": [],
+      "enforcement_actions": [],
+      "last_updated": "2026-03-23"
+    },
+    "KS": {
+      "name": "Kansas",
+      "zone": "green",
+      "summary": "Legal, minimal restrictions",
+      "active_bills": [],
+      "laws_in_effect": [],
+      "enforcement_actions": [],
+      "last_updated": "2026-03-23"
+    },
+    "AL": {
+      "name": "Alabama",
+      "zone": "green",
+      "summary": "Legal, minimal restrictions",
+      "active_bills": [],
+      "laws_in_effect": [],
+      "enforcement_actions": [],
+      "last_updated": "2026-03-23"
+    },
+    "CA": {
+      "name": "California",
+      "zone": "green",
+      "summary": "Legal, minimal restrictions",
+      "active_bills": [],
+      "laws_in_effect": [],
+      "enforcement_actions": [],
+      "last_updated": "2026-03-23"
+    },
+    "AR": {
+      "name": "Arkansas",
+      "zone": "green",
+      "summary": "Legal, minimal restrictions",
+      "active_bills": [],
+      "laws_in_effect": [],
+      "enforcement_actions": [],
+      "last_updated": "2026-03-23"
+    },
+    "IN": {
+      "name": "Indiana",
+      "zone": "green",
+      "summary": "Legal, minimal restrictions",
+      "active_bills": [],
+      "laws_in_effect": [],
+      "enforcement_actions": [],
+      "last_updated": "2026-03-23"
+    },
+    "IA": {
+      "name": "Iowa",
+      "zone": "green",
+      "summary": "Legal, minimal restrictions",
+      "active_bills": [],
+      "laws_in_effect": [],
+      "enforcement_actions": [],
+      "last_updated": "2026-03-23"
+    },
+    "LA": {
+      "name": "Louisiana",
+      "zone": "green",
+      "summary": "Legal, minimal restrictions",
+      "active_bills": [],
+      "laws_in_effect": [],
+      "enforcement_actions": [],
+      "last_updated": "2026-03-23"
+    },
+    "ME": {
+      "name": "Maine",
+      "zone": "green",
+      "summary": "Legal, minimal restrictions",
+      "active_bills": [],
+      "laws_in_effect": [],
+      "enforcement_actions": [],
+      "last_updated": "2026-03-23"
+    },
+    "MA": {
+      "name": "Massachusetts",
+      "zone": "green",
+      "summary": "Legal, minimal restrictions",
+      "active_bills": [],
+      "laws_in_effect": [],
+      "enforcement_actions": [],
+      "last_updated": "2026-03-23"
+    },
+    "MN": {
+      "name": "Minnesota",
+      "zone": "green",
+      "summary": "Legal, minimal restrictions",
+      "active_bills": [],
+      "laws_in_effect": [],
+      "enforcement_actions": [],
+      "last_updated": "2026-03-23"
+    },
+    "MS": {
+      "name": "Mississippi",
+      "zone": "green",
+      "summary": "Legal, minimal restrictions",
+      "active_bills": [],
+      "laws_in_effect": [],
+      "enforcement_actions": [],
+      "last_updated": "2026-03-23"
+    },
+    "MT": {
+      "name": "Montana",
+      "zone": "green",
+      "summary": "Legal, minimal restrictions",
+      "active_bills": [],
+      "laws_in_effect": [],
+      "enforcement_actions": [],
+      "last_updated": "2026-03-23"
+    },
+    "NE": {
+      "name": "Nebraska",
+      "zone": "green",
+      "summary": "Legal, minimal restrictions",
+      "active_bills": [],
+      "laws_in_effect": [],
+      "enforcement_actions": [],
+      "last_updated": "2026-03-23"
+    },
+    "NV": {
+      "name": "Nevada",
+      "zone": "green",
+      "summary": "Legal, minimal restrictions",
+      "active_bills": [],
+      "laws_in_effect": [],
+      "enforcement_actions": [],
+      "last_updated": "2026-03-23"
+    },
+    "NH": {
+      "name": "New Hampshire",
+      "zone": "green",
+      "summary": "Legal, minimal restrictions",
+      "active_bills": [],
+      "laws_in_effect": [],
+      "enforcement_actions": [],
+      "last_updated": "2026-03-23"
+    },
+    "NJ": {
+      "name": "New Jersey",
+      "zone": "green",
+      "summary": "Legal, minimal restrictions",
+      "active_bills": [],
+      "laws_in_effect": [],
+      "enforcement_actions": [],
+      "last_updated": "2026-03-23"
+    },
+    "NM": {
+      "name": "New Mexico",
+      "zone": "green",
+      "summary": "Legal, minimal restrictions",
+      "active_bills": [],
+      "laws_in_effect": [],
+      "enforcement_actions": [],
+      "last_updated": "2026-03-23"
+    },
+    "OR": {
+      "name": "Oregon",
+      "zone": "green",
+      "summary": "Legal, minimal restrictions",
+      "active_bills": [],
+      "laws_in_effect": [],
+      "enforcement_actions": [],
+      "last_updated": "2026-03-23"
+    },
+    "RI": {
+      "name": "Rhode Island",
+      "zone": "green",
+      "summary": "Legal, minimal restrictions",
+      "active_bills": [],
+      "laws_in_effect": [],
+      "enforcement_actions": [],
+      "last_updated": "2026-03-23"
+    },
+    "VT": {
+      "name": "Vermont",
+      "zone": "green",
+      "summary": "Legal, minimal restrictions",
+      "active_bills": [],
+      "laws_in_effect": [],
+      "enforcement_actions": [],
+      "last_updated": "2026-03-23"
+    },
+    "WA": {
+      "name": "Washington",
+      "zone": "green",
+      "summary": "Legal, minimal restrictions",
+      "active_bills": [],
+      "laws_in_effect": [],
+      "enforcement_actions": [],
+      "last_updated": "2026-03-23"
+    },
+    "WV": {
+      "name": "West Virginia",
+      "zone": "green",
+      "summary": "Legal, minimal restrictions",
+      "active_bills": [],
+      "laws_in_effect": [],
+      "enforcement_actions": [],
+      "last_updated": "2026-03-23"
+    },
+    "WY": {
+      "name": "Wyoming",
+      "zone": "green",
+      "summary": "Legal, minimal restrictions",
+      "active_bills": [],
+      "laws_in_effect": [],
+      "enforcement_actions": [],
+      "last_updated": "2026-03-23"
+    },
+    "AK": {
+      "name": "Alaska",
+      "zone": "green",
+      "summary": "Legal, minimal restrictions",
+      "active_bills": [],
+      "laws_in_effect": [],
+      "enforcement_actions": [],
+      "last_updated": "2026-03-23"
+    },
+    "HI": {
+      "name": "Hawaii",
+      "zone": "green",
+      "summary": "Legal, minimal restrictions",
+      "active_bills": [],
+      "laws_in_effect": [],
+      "enforcement_actions": [],
+      "last_updated": "2026-03-23"
+    },
+    "ID": {
+      "name": "Idaho",
+      "zone": "green",
+      "summary": "Legal, minimal restrictions",
+      "active_bills": [],
+      "laws_in_effect": [],
+      "enforcement_actions": [],
+      "last_updated": "2026-03-23"
+    },
+    "DE": {
+      "name": "Delaware",
+      "zone": "green",
+      "summary": "Legal, minimal restrictions",
+      "active_bills": [],
+      "laws_in_effect": [],
+      "enforcement_actions": [],
+      "last_updated": "2026-03-23"
+    },
+    "UT": {
+      "name": "Utah",
+      "zone": "green",
+      "summary": "Legal, minimal restrictions",
+      "active_bills": [],
+      "laws_in_effect": [],
+      "enforcement_actions": [],
+      "last_updated": "2026-03-23"
+    },
+    "SD": {
+      "name": "South Dakota",
+      "zone": "green",
+      "summary": "Legal, minimal restrictions",
+      "active_bills": [],
+      "laws_in_effect": [],
+      "enforcement_actions": [],
+      "last_updated": "2026-03-23"
+    }
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "role": "Backend Developer",
+  "description": "Backend developer for RE Reset 2.0, CSU student preferred",
+  "required": [
+    {
+      "keyword": "backend",
+      "weight": 10,
+      "aliases": ["back-end", "server-side", "backend development", "backend engineer"]
+    },
+    {
+      "keyword": "full-stack",
+      "weight": 8,
+      "aliases": ["fullstack", "full stack", "full-stack developer"]
+    },
+    {
+      "keyword": "programming",
+      "weight": 8,
+      "aliases": ["developer", "software engineer", "coding", "software development"]
+    }
+  ],
+  "preferred": [
+    {
+      "keyword": "Python",
+      "weight": 5,
+      "aliases": ["py", "django", "flask", "fastapi", "python developer"]
+    },
+    {
+      "keyword": "Node.js",
+      "weight": 5,
+      "aliases": ["nodejs", "node", "express", "nestjs", "javascript backend"]
+    },
+    {
+      "keyword": "API",
+      "weight": 4,
+      "aliases": ["REST", "RESTful", "API development", "API integration", "web services"]
+    },
+    {
+      "keyword": "CSU",
+      "weight": 4,
+      "aliases": ["Cleveland State", "CSU student", "Cleveland State University"]
+    },
+    {
+      "keyword": "database",
+      "weight": 3,
+      "aliases": ["SQL", "PostgreSQL", "MySQL", "MongoDB", "database design"]
+    }
+  ],
+  "nice_to_have": [
+    {
+      "keyword": "AI",
+      "weight": 2,
+      "aliases": ["machine learning", "ML", "artificial intelligence", "AI/ML", "LLM"]
+    },
+    {
+      "keyword": "cloud",
+      "weight": 2,
+      "aliases": ["AWS", "GCP", "Azure", "cloud services", "serverless"]
+    },
+    {
+      "keyword": "Git",
+      "weight": 1,
+      "aliases": ["GitHub", "version control", "git workflow"]
+    },
+    {
+      "keyword": "Docker",
+      "weight": 1,
+      "aliases": ["containerization", "kubernetes", "k8s"]
+    }
+  ],
+  "thresholds": {
+    "auto_yes": 28,
+    "review": 18,
+    "auto_no": 10
+  },
+  "notes": "CSU student strongly preferred. Backend experience is must-have. Python/Node.js highly valued. AI/ML interest is a plus for future features."
+}

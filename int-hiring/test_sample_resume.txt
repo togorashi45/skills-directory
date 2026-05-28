@@ -1,0 +1,53 @@
+SARAH CHEN
+Software Engineer
+sarah.chen@email.com | (216) 555-0142
+LinkedIn: linkedin.com/in/sarahchen | GitHub: github.com/sarahchen
+
+EDUCATION
+Cleveland State University, Cleveland, OH
+Bachelor of Science in Computer Science (Expected May 2027)
+GPA: 3.8/4.0
+
+EXPERIENCE
+
+Backend Developer Intern - TechCorp Solutions (Summer 2025)
+• Developed RESTful APIs using Node.js and Express for customer management system
+• Integrated third-party APIs including Stripe payment processing and SendGrid email services
+• Implemented PostgreSQL database schemas and optimized query performance
+• Collaborated with frontend team using Git workflow and code reviews
+• Built automated testing suite with Jest achieving 85% code coverage
+
+Full-Stack Developer - Cleveland State Computer Science Club (2024-Present)
+• Lead backend development for student portal using Python Flask framework
+• Designed and implemented user authentication system with JWT tokens
+• Created data visualization dashboard connecting to university MySQL database
+• Deployed application to AWS EC2 with Docker containerization
+• Mentored 5 junior developers in backend development best practices
+
+PROJECTS
+
+AI-Powered Study Assistant (Personal Project, 2025)
+• Built intelligent tutoring chatbot using OpenAI GPT API and Python
+• Implemented natural language processing for quiz generation
+• Deployed as web service with FastAPI and PostgreSQL database
+• Achieved 500+ active users within first month
+
+Real Estate Market Analysis Tool (Hackathon Winner, 2024)
+• Developed data scraping pipeline for real estate listings using Python Beautiful Soup
+• Created RESTful API serving processed market data to React frontend
+• Implemented machine learning model for price prediction using scikit-learn
+• Won 1st place at Cleveland Tech Hackathon
+
+TECHNICAL SKILLS
+
+Languages: Python, JavaScript, Java, SQL, HTML/CSS
+Backend: Node.js, Express, Flask, FastAPI, Django
+Databases: PostgreSQL, MySQL, MongoDB, Redis
+Cloud & DevOps: AWS (EC2, S3, Lambda), Docker, Git, GitHub Actions
+APIs & Integration: REST, GraphQL, OAuth, Stripe, SendGrid, OpenAI API
+AI/ML: TensorFlow, scikit-learn, OpenAI API, NLP basics
+
+ACTIVITIES
+• Cleveland State University Computer Science Club - Backend Lead
+• HackCLE Organizing Committee Member
+• CS Department Peer Tutor (Python, Data Structures)

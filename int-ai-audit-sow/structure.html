@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>{{client_name}} - AI Build Plan | RE Reset</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <style>
+    {{css_content}}
+  </style>
+</head>
+<body>
+  <!-- NAV -->
+  <nav id="nav" class="nav-initial">
+    <div class="nav-logo">RE Reset</div>
+    <ul class="nav-links">
+      <li><a href="#profile">Profile</a></li>
+      <li><a href="#bottlenecks">Bottlenecks</a></li>
+      <li><a href="#build-plan">Build Plan</a></li>
+      <li><a href="#timeline">Timeline</a></li>
+      <li><a href="#investment">Investment</a></li>
+    </ul>
+    <div class="nav-actions">
+      <a href="#investment" class="nav-cta">Get Started →</a>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section id="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-pattern"></div>
+    <div class="hero-content">
+      <div class="hero-badge"><span class="hero-badge-dot"></span>Custom AI Implementation Plan</div>
+      <p class="hero-logo">RE Reset</p>
+      <p class="hero-client">Prepared for {{client_name}}</p>
+      <h1 class="hero-headline">{{client_name}}'s<br><span>Custom AI Build Plan</span></h1>
+      <p class="hero-summary">{{hero_summary}}</p>
+      <div class="hero-actions">
+        <a href="#profile" class="btn-primary">View Plan ↓</a>
+        <a href="#investment" class="btn-secondary">See Investment</a>
+      </div>
+      <div class="hero-scroll">
+        <span>Scroll</span>
+        <span>↓</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- STATS STRIP -->
+  <section id="stats" class="stats-strip">
+    <div class="stat-card">
+      <div class="stat-value">{{stat_weeks}}</div>
+      <div class="stat-label">Week Build</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-value">{{stat_deliverables}}</div>
+      <div class="stat-label">Core Deliverables</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-value">${{stat_investment}}</div>
+      <div class="stat-label">Total Investment</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-value">{{stat_goal}}</div>
+      <div class="stat-label">Deals/Year Goal</div>
+    </div>
+  </section>
+
+  <!-- BUSINESS PROFILE -->
+  <section id="profile">
+    <div class="section-inner">
+      <div class="section-label fade-in">Business Profile</div>
+      <h2 class="section-title fade-in">Your Operation at a Glance</h2>
+      <p class="section-subtitle fade-in">Context from our call. The foundation for every deliverable we build.</p>
+
+      <div class="profile-grid">
+        <div class="profile-card fade-in">
+          <div class="profile-icon">🏠</div>
+          <div class="profile-label">Business Type</div>
+          <div class="profile-value">{{profile_type}}</div>
+        </div>
+        <div class="profile-card fade-in fade-in-delay-1">
+          <div class="profile-icon">📍</div>
+          <div class="profile-label">Market</div>
+          <div class="profile-value">{{profile_market}}</div>
+        </div>
+        <div class="profile-card fade-in fade-in-delay-2">
+          <div class="profile-icon">👥</div>
+          <div class="profile-label">Team</div>
+          <div class="profile-value">{{profile_team}}</div>
+        </div>
+        <div class="profile-card fade-in fade-in-delay-3">
+          <div class="profile-icon">📊</div>
+          <div class="profile-label">Deal Volume</div>
+          <div class="profile-value">{{profile_volume}}</div>
+        </div>
+        <div class="profile-card fade-in">
+          <div class="profile-icon">📣</div>
+          <div class="profile-label">Lead Gen</div>
+          <div class="profile-value">{{profile_leadgen}}</div>
+        </div>
+        <div class="profile-card fade-in fade-in-delay-1">
+          <div class="profile-icon">⚙️</div>
+          <div class="profile-label">Current Ops</div>
+          <div class="profile-value">{{profile_ops}}</div>
+        </div>
+        <div class="profile-card fade-in fade-in-delay-2">
+          <div class="profile-icon">💰</div>
+          <div class="profile-label">Pain Points</div>
+          <div class="profile-value">{{profile_pain}}</div>
+        </div>
+        <div class="profile-card fade-in fade-in-delay-3">
+          <div class="profile-icon">🆕</div>
+          <div class="profile-label">New This Engagement</div>
+          <div class="profile-value">{{profile_new}}</div>
+        </div>
+      </div>
+
+      <div class="exec-summary-card fade-in">
+        <div class="exec-summary-accent"></div>
+        <p>{{exec_summary}}</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- BOTTLENECKS -->
+  <section id="bottlenecks" class="section-dark">
+    <div class="section-inner">
+      <div class="section-label fade-in">What We Heard</div>
+      <h2 class="section-title fade-in">Your Top Bottlenecks</h2>
+      <p class="section-subtitle fade-in">Friction points slowing you down. Ranked by revenue impact.</p>
+
+      <div class="bottleneck-grid">
+        <div class="bottleneck-card impact-high fade-in">
+          <div class="bottleneck-header"><div class="bottleneck-rank">1</div><div class="bottleneck-name">{{bn_1_name}}</div></div>
+          <div class="bottleneck-desc">{{bn_1_desc}}</div>
+          <span class="impact-badge {{bn_1_class}}">{{bn_1_badge}}</span>
+        </div>
+        <div class="bottleneck-card impact-high fade-in fade-in-delay-1">
+          <div class="bottleneck-header"><div class="bottleneck-rank">2</div><div class="bottleneck-name">{{bn_2_name}}</div></div>
+          <div class="bottleneck-desc">{{bn_2_desc}}</div>
+          <span class="impact-badge {{bn_2_class}}">{{bn_2_badge}}</span>
+        </div>
+        <div class="bottleneck-card impact-high fade-in fade-in-delay-2">
+          <div class="bottleneck-header"><div class="bottleneck-rank">3</div><div class="bottleneck-name">{{bn_3_name}}</div></div>
+          <div class="bottleneck-desc">{{bn_3_desc}}</div>
+          <span class="impact-badge {{bn_3_class}}">{{bn_3_badge}}</span>
+        </div>
+        <div class="bottleneck-card impact-medium-high fade-in">
+          <div class="bottleneck-header"><div class="bottleneck-rank">4</div><div class="bottleneck-name">{{bn_4_name}}</div></div>
+          <div class="bottleneck-desc">{{bn_4_desc}}</div>
+          <span class="impact-badge {{bn_4_class}}">{{bn_4_badge}}</span>
+        </div>
+        <div class="bottleneck-card impact-medium-high fade-in fade-in-delay-1">
+          <div class="bottleneck-header"><div class="bottleneck-rank">5</div><div class="bottleneck-name">{{bn_5_name}}</div></div>
+          <div class="bottleneck-desc">{{bn_5_desc}}</div>
+          <span class="impact-badge {{bn_5_class}}">{{bn_5_badge}}</span>
+        </div>
+        <div class="bottleneck-card impact-medium fade-in fade-in-delay-2">
+          <div class="bottleneck-header"><div class="bottleneck-rank">6</div><div class="bottleneck-name">{{bn_6_name}}</div></div>
+          <div class="bottleneck-desc">{{bn_6_desc}}</div>
+          <span class="impact-badge {{bn_6_class}}">{{bn_6_badge}}</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BUILD PLAN -->
+  <section id="build-plan">
+    <div class="section-inner">
+      <div class="section-label fade-in">Your Custom Build Plan</div>
+      <h2 class="section-title fade-in">{{stat_deliverables}} Deliverables. {{stat_weeks}} Weeks.</h2>
+      <p class="section-subtitle fade-in">Each week you receive a completed deliverable. Built, tested, handed off ready to use.</p>
+
+      <div class="deliverables-grid">
+        <div class="deliverable-card fade-in">
+          <div class="deliverable-week">Week 1</div>
+          <div class="deliverable-name">{{dl_1_name}}</div>
+          <div class="deliverable-pill">{{dl_1_pillar}}</div>
+          <p class="deliverable-desc">{{dl_1_desc}}</p>
+        </div>
+        <div class="deliverable-card{{dl_2_featured}} fade-in fade-in-delay-1">
+          <div class="deliverable-week">Week 2</div>
+          <div class="deliverable-name">{{dl_2_name}}</div>
+          <div class="deliverable-pill">{{dl_2_pillar}}</div>
+          {{dl_2_badge_html}}
+          <p class="deliverable-desc">{{dl_2_desc}}</p>
+        </div>
+        <div class="deliverable-card fade-in fade-in-delay-2">
+          <div class="deliverable-week">Week 3</div>
+          <div class="deliverable-name">{{dl_3_name}}</div>
+          <div class="deliverable-pill">{{dl_3_pillar}}</div>
+          <p class="deliverable-desc">{{dl_3_desc}}</p>
+        </div>
+        <div class="deliverable-card fade-in">
+          <div class="deliverable-week">Week 4</div>
+          <div class="deliverable-name">{{dl_4_name}}</div>
+          <div class="deliverable-pill">{{dl_4_pillar}}</div>
+          <p class="deliverable-desc">{{dl_4_desc}}</p>
+        </div>
+        <div class="deliverable-card fade-in fade-in-delay-1">
+          <div class="deliverable-week">Week 5</div>
+          <div class="deliverable-name">{{dl_5_name}}</div>
+          <div class="deliverable-pill">{{dl_5_pillar}}</div>
+          <p class="deliverable-desc">{{dl_5_desc}}</p>
+        </div>
+        <div class="deliverable-card fade-in fade-in-delay-2">
+          <div class="deliverable-week">Week 6</div>
+          <div class="deliverable-name">{{dl_6_name}}</div>
+          <div class="deliverable-pill">{{dl_6_pillar}}</div>
+          <p class="deliverable-desc">{{dl_6_desc}}</p>
+        </div>
+        <div class="deliverable-card fade-in">
+          <div class="deliverable-week">Week 7</div>
+          <div class="deliverable-name">{{dl_7_name}}</div>
+          <div class="deliverable-pill">{{dl_7_pillar}}</div>
+          <p class="deliverable-desc">{{dl_7_desc}}</p>
+        </div>
+        <div class="deliverable-card fade-in fade-in-delay-1">
+          <div class="deliverable-week">Week 8</div>
+          <div class="deliverable-name">{{dl_8_name}}</div>
+          <div class="deliverable-pill">{{dl_8_pillar}}</div>
+          <p class="deliverable-desc">{{dl_8_desc}}</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TIMELINE -->
+  <section id="timeline" class="section-beige">
+    <div class="section-inner">
+      <div class="section-label fade-in">The Engagement</div>
+      <h2 class="section-title fade-in">{{timeline_title}}</h2>
+      <p class="section-subtitle fade-in">{{timeline_subtitle}}</p>
+
+      <div class="timeline-columns fade-in">
+        <div class="timeline-column">
+          <h3 class="timeline-phase">Month 1: Build</h3>
+          <ul class="timeline-list">
+            {{timeline_m1_items}}
+          </ul>
+        </div>
+        <div class="timeline-column">
+          <h3 class="timeline-phase">Month 2: Train + Support</h3>
+          <ul class="timeline-list">
+            {{timeline_m2_items}}
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- INVESTMENT -->
+  <section id="investment">
+    <div class="section-inner">
+      <div class="section-label fade-in">Investment</div>
+      <h2 class="section-title fade-in">Your Investment</h2>
+      <p class="section-subtitle fade-in">Everything above. {{stat_weeks}} weeks. One flat price.</p>
+
+      <div class="invest-container fade-in">
+        <div class="invest-total">
+          <div class="invest-total-label">Total Engagement</div>
+          <div class="invest-total-value">${{stat_investment}}</div>
+          <div class="invest-total-sub">{{stat_deliverables}} custom deliverables over {{stat_weeks}} weeks</div>
+        </div>
+        <div class="invest-breakdown">
+          <div class="invest-col">
+            <div class="invest-label">Payment 1 — Deposit</div>
+            <div class="invest-value">${{invest_deposit}}</div>
+            <div class="invest-sub">{{invest_deposit_note}}</div>
+          </div>
+          <div class="invest-col">
+            <div class="invest-label">Payment 2 — Delivery</div>
+            <div class="invest-value">${{invest_balance}}</div>
+            <div class="invest-sub">{{invest_balance_note}}</div>
+          </div>
+        </div>
+        <div class="invest-support fade-in">
+          <div class="invest-support-icon">🔧</div>
+          <div>
+            <div class="invest-support-label">Ongoing Support</div>
+            <div class="invest-support-value">${{support_monthly}}/month</div>
+            <div class="invest-support-sub">{{support_desc}}</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEXT STEPS -->
+  <section id="next-steps" class="section-beige">
+    <div class="section-inner">
+      <div class="section-label fade-in">Next Steps</div>
+      <h2 class="section-title fade-in">Ready to Start?</h2>
+      <p class="section-subtitle fade-in">Simple steps to get your AI stack built.</p>
+
+      <div class="next-steps-grid">
+        <div class="next-step-card fade-in">
+          <div class="step-num">1</div>
+          <div class="step-title">{{step_1_title}}</div>
+          <p class="step-desc">{{step_1_desc}}</p>
+        </div>
+        <div class="next-step-card fade-in fade-in-delay-1">
+          <div class="step-num">2</div>
+          <div class="step-title">{{step_2_title}}</div>
+          <p class="step-desc">{{step_2_desc}}</p>
+        </div>
+        <div class="next-step-card fade-in fade-in-delay-2">
+          <div class="step-num">3</div>
+          <div class="step-title">{{step_3_title}}</div>
+          <p class="step-desc">{{step_3_desc}}</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-content">
+      <div class="footer-logo">RE Reset</div>
+      <div class="footer-text">{{footer_text}}</div>
+      <div class="footer-contact">Questions? Call or text Jake: {{jake_phone}}</div>
+    </div>
+  </footer>
+
+  <script>
+    // Sticky nav shadow on scroll
+    const nav = document.getElementById('nav');
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 50) {
+        nav.classList.add('scrolled');
+        nav.classList.remove('nav-initial');
+      } else {
+        nav.classList.remove('scrolled');
+        nav.classList.add('nav-initial');
+      }
+    });
+
+    // Fade-in on scroll
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+        }
+      });
+    }, { threshold: 0.1 });
+
+    document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+  </script>
+</body>
+</html>

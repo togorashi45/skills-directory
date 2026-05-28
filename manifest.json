@@ -1,0 +1,1987 @@
+[
+  {
+    "name": "academic-verify",
+    "path": "skills/academic-verify/SKILL.md",
+    "description": "Verify a research claim or academic citation by tracing it through publication → methodology → raw data → independent replication. Routes through perplexity-research for the actual web lookup, then formats results as a citation-checked brain page. Use when a book/article/conversation cites a study and you want to confirm the claim is real, replicated, and accurately characterized."
+  },
+  {
+    "name": "ai-financial-qa",
+    "path": "skills/ai-financial-qa/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "archive-crawler",
+    "path": "skills/archive-crawler/SKILL.md",
+    "description": "Universal archivist for personal file archives (Dropbox/B2/Gmail-takeout/local-mount/hard-drive-dump). Filters for high-value content (the user's own writing, ideas, relationships) and surfaces it interactively. REFUSES TO RUN without an explicit gbrain.yml `archive-crawler.scan_paths:` allow-list."
+  },
+  {
+    "name": "article-enrichment",
+    "path": "skills/article-enrichment/SKILL.md",
+    "description": "Transform raw article text dumps in the brain into structured pages with executive summary, verbatim quotes, key insights, why-it-matters, and cross-references. Replaces walls-of-text with quotable, actionable brain pages."
+  },
+  {
+    "name": "arv-calculator",
+    "path": "skills/arv-calculator/SKILL.md",
+    "description": "Calculate After Repair Value (ARV) using comparable sales with adjustments for sqft, beds/baths, condition, age, and lot size. Use after comp-pull to produce a defensible ARV estimate with confidence rating."
+  },
+  {
+    "name": "assignment-agreement-generator",
+    "path": "skills/assignment-agreement-generator/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "balloon-payment-calendar",
+    "path": "skills/balloon-payment-calendar/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "book-mirror",
+    "path": "skills/book-mirror/SKILL.md",
+    "description": "Take any book (EPUB/PDF), produce a personalized chapter-by-chapter analysis with two-column tables. Left column preserves the chapter content; right column maps every idea to the reader's actual life using brain context. Output is a single brain page at media/books/<slug>-personalized.md plus an optional PDF via brain-pdf."
+  },
+  {
+    "name": "brain-ops",
+    "path": "skills/brain-ops/SKILL.md",
+    "description": "|"
+  },
+  {
+    "name": "brain-pdf",
+    "path": "skills/brain-pdf/SKILL.md",
+    "description": "Generate a publication-quality PDF from any brain page via the gstack make-pdf binary. Strips YAML frontmatter, sanitizes emoji, applies running headers and page numbers. Brain page is always the source of truth; PDF is a rendering."
+  },
+  {
+    "name": "briefing",
+    "path": "skills/briefing/SKILL.md",
+    "description": "Compile daily briefing with meeting context, active deals, and citation tracking"
+  },
+  {
+    "name": "buyer-list-manager",
+    "path": "skills/buyer-list-manager/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "calendar-optimizer",
+    "path": "skills/calendar-optimizer/SKILL.md",
+    "description": "Analyze and optimize Jake McKinney's Google Calendar (jake@rspur.com) for deep work blocks, showing/travel time, and scheduling conflicts. Audits the current week or a target period, identifies fragmented time, suggests restructuring, and can create properly configured calendar events. Use when Jake wants to optimize his schedule, find time for deep work, reorganize his week, check for scheduling conflicts, or add buffer time between calls. Triggers on: optimize my calendar, find time for deep work, restructure my week, schedule audit, add buffer time, calendar review, when should I schedule X, find me time for X."
+  },
+  {
+    "name": "cap-rate-comp",
+    "path": "skills/cap-rate-comp/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "cap-rate-tracker",
+    "path": "skills/cap-rate-tracker/SKILL.md",
+    "description": "Maintain live cap-rate intelligence by metro/submarket/class. Use when you need to benchmark a deal’s entry/exit cap or publish a cap-rate heat map for investors."
+  },
+  {
+    "name": "capital-stack",
+    "path": "skills/capital-stack/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "cash-flow-projector",
+    "path": "skills/cash-flow-projector/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "cc-email-triage",
+    "path": "skills/cc-email-triage/SKILL.md",
+    "description": "Claude Code skill for triaging Jake's Gmail inbox (jake@rspur.com). Uses Gmail MCP to classify emails into three tiers (Reply Needed, Review, Noise), handles alias-aware routing, drafts replies, and archives noise. Adapted from ericporres/email-triage-plugin + claudeblattman.com EA patterns. Use in Claude Code or as a standalone coworker plugin when Jake says \"triage my email\", \"check inbox\", or \"what needs a reply\"."
+  },
+  {
+    "name": "citation-fixer",
+    "path": "skills/citation-fixer/SKILL.md",
+    "description": "|"
+  },
+  {
+    "name": "commercial-acquisition",
+    "path": "skills/commercial-acquisition/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "comp-pull",
+    "path": "skills/comp-pull/SKILL.md",
+    "description": "Pull comparable sales for a subject property using Redfin, Zillow, and public records. Use when you need recent sold comps to support ARV estimates, offer pricing, or market analysis."
+  },
+  {
+    "name": "competitor-flip-tracker",
+    "path": "skills/competitor-flip-tracker/SKILL.md",
+    "description": "Track competitor flip activity in a target market by identifying properties sold 2+ times within 12 months. Use when an investor asks who's flipping in their market, wants to track competition, or wants to reverse-engineer competitor strategies. Triggers on: competitor flips, who's flipping, flip activity, competition tracker, flip pairs, who are the active flippers."
+  },
+  {
+    "name": "concept-synthesis",
+    "path": "skills/concept-synthesis/SKILL.md",
+    "description": "Deduplicate and synthesize raw concept stubs into a tiered intellectual map (T1 Canon to T4 Riff), tracing idea evolution across sources over time. Transforms thousands of raw concept pages into a curated intellectual fingerprint."
+  },
+  {
+    "name": "contractor-scorecard",
+    "path": "skills/contractor-scorecard/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "creative-offers-generator",
+    "path": "skills/creative-offers-generator/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "crm-realtime-update",
+    "path": "skills/crm-realtime-update/SKILL.md",
+    "description": "Capture client/prospect updates from Jake in real-time via chat or voice. When Jake mentions a client status change, follow-up outcome, contract renegotiation, new lead, or SOW sent, immediately update ClickUp and/or GHL. Use whenever Jake says \"I talked to [name]\", \"I followed up with [name]\", \"[name] is now a client\", \"I sent a SOW to [name]\", or any status update about clients/prospects/team."
+  },
+  {
+    "name": "cron-scheduler",
+    "path": "skills/cron-scheduler/SKILL.md",
+    "description": "|"
+  },
+  {
+    "name": "cross-modal-review",
+    "path": "skills/cross-modal-review/SKILL.md",
+    "description": "|"
+  },
+  {
+    "name": "daily-briefing",
+    "path": "skills/daily-briefing/SKILL.md",
+    "description": "Generate a morning briefing for Jake McKinney at The Real Estate Reset. Aggregates market news, GHL pipeline updates, ClickUp tasks due today, calendar events, and key alerts into a single daily digest. Use when Jake asks for a morning briefing, daily summary, what's on the agenda today, or start of day rundown. Triggers on: daily briefing, morning brief, what's today, start of day, daily rundown, what do I have today."
+  },
+  {
+    "name": "daily-mls-feed",
+    "path": "skills/daily-mls-feed/SKILL.md",
+    "description": "Pull new MLS listings matching deal criteria from Redfin and Realtor.com. Run daily to surface fresh deals before competitors. Outputs a digest with address, price, DOM, sqft, beds/baths, and link. Can be scheduled as a cron job."
+  },
+  {
+    "name": "daily-planner",
+    "path": "skills/daily-planner/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "daily-task-manager",
+    "path": "skills/daily-task-manager/SKILL.md",
+    "description": "|"
+  },
+  {
+    "name": "daily-task-prep",
+    "path": "skills/daily-task-prep/SKILL.md",
+    "description": "|"
+  },
+  {
+    "name": "data-research",
+    "path": "skills/data-research/SKILL.md",
+    "description": "|"
+  },
+  {
+    "name": "deal-pnl",
+    "path": "skills/deal-pnl/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "deal-predictor",
+    "path": "skills/deal-predictor/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "decision-framework",
+    "path": "skills/decision-framework/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "document-organizer",
+    "path": "skills/document-organizer/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "dodd-frank-dti-prequalifier",
+    "path": "skills/dodd-frank-dti-prequalifier/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "dom-tracker",
+    "path": "skills/dom-tracker/SKILL.md",
+    "description": "Track Days on Market (DOM) trends by submarket to gauge demand strength and identify pricing opportunities. Pulls DOM data by ZIP, property type, and price range from MLS-adjacent sources. Use when an investor needs to price a flip correctly, evaluate how fast a market moves, or identify submarkets where listings are sitting. Triggers on: days on market, DOM trends, how long are homes sitting, pricing strategy, absorption, how fast are homes selling, market speed by zip."
+  },
+  {
+    "name": "double-close-compliance",
+    "path": "skills/double-close-compliance/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "email-triage",
+    "path": "skills/email-triage/SKILL.md",
+    "description": "Triage, classify, and prioritize Jake McKinney's Gmail inbox (jake@rspur.com) for The Real Estate Reset. Categorizes emails by type and urgency, surfaces action items, drafts replies to routine messages, and flags anything requiring Jake's attention. Use when Jake asks to check email, triage inbox, what emails need attention, any urgent emails, or wants a quick inbox summary. Triggers on: check email, triage inbox, email summary, what's in my inbox, urgent emails, email rundown, any important emails."
+  },
+  {
+    "name": "enrich",
+    "path": "skills/enrich/SKILL.md",
+    "description": "|"
+  },
+  {
+    "name": "escrow-change-alert",
+    "path": "skills/escrow-change-alert/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "eviction-prep",
+    "path": "skills/eviction-prep/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "eviction-process-assistant",
+    "path": "skills/eviction-process-assistant/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "expired-listings-hunter",
+    "path": "skills/expired-listings-hunter/SKILL.md",
+    "description": "Identify and pursue expired, withdrawn, and canceled MLS listings where sellers may still be motivated but no longer have listing agent representation. Use when sourcing deals from sellers who tried the traditional route without success, targeting owners who may now be open to cash offers or creative terms. Outputs a prioritized list of expired listings with owner contact info and outreach strategy."
+  },
+  {
+    "name": "fair-housing-guardian",
+    "path": "skills/fair-housing-guardian/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "follow-up-sequence-manager",
+    "path": "skills/follow-up-sequence-manager/SKILL.md",
+    "description": "Manage multi-touch follow-up sequences for real estate leads. Generates timed messages (email, SMS, voicemail scripts) at Day 1, 3, 7, 14, 30, 60, 90 intervals. Supports seller, buyer, and agent sequence types. Tracks stage, supports pause/resume. Use when you need to build or continue a follow-up campaign for any lead type."
+  },
+  {
+    "name": "functional-area-resolver",
+    "path": "skills/functional-area-resolver/SKILL.md",
+    "description": "|"
+  },
+  {
+    "name": "goal-tracker",
+    "path": "skills/goal-tracker/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "idea-ingest",
+    "path": "skills/idea-ingest/SKILL.md",
+    "description": "|"
+  },
+  {
+    "name": "ingest",
+    "path": "skills/ingest/SKILL.md",
+    "description": "Route content to specialized ingestion skills. Detects input type and delegates."
+  },
+  {
+    "name": "insurance-gap-detector",
+    "path": "skills/insurance-gap-detector/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "int-ai-audit-sow",
+    "path": "skills/int-ai-audit-sow/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "audio-insights",
+    "path": "skills/int-audio-insights/SKILL.md",
+    "description": "Analyze spoken content from recordings with Whisper and produce targeted outputs for three core use cases: (1) sales call transcription + analysis, (2) voice note transcription, and (3) YouTube transcript-to-chapters. Use when users ask to transcribe audio/video, extract objections or action items from calls, convert voice notes to clean text, or generate timestamped YouTube chapter markers and summaries."
+  },
+  {
+    "name": "calendar-optimizer",
+    "path": "skills/int-calendar-optimizer/SKILL.md",
+    "description": "Optimize Jake's calendar for deep work, showing time, and travel. Analyzes the week ahead, identifies fragmented blocks, suggests restructuring, and flags scheduling conflicts. Use when Jake asks to \"optimize my calendar\", \"find me deep work time\", \"block focus time\", or \"how's my week looking\". Can suggest changes — Jake approves before anything is moved."
+  },
+  {
+    "name": "calendar-photo",
+    "path": "skills/int-calendar-photo/SKILL.md",
+    "description": "Extract events from a photo of a physical wall calendar and create them on Google Calendar. Use when a user sends a photo of a whiteboard calendar, wall calendar, or any handwritten/printed monthly calendar and wants those events added to their digital calendar. Triggers on calendar photo, snap calendar, read calendar, sync wall calendar."
+  },
+  {
+    "name": "cognitive-infrastructure",
+    "path": "skills/int-cognitive-infrastructure/SKILL.md",
+    "description": "Implement an improved persistent memory system for OpenClaw workspaces using /mind files, mode-based session booting, structured logs, decision tracking, error prevention, and periodic consolidation. Use when users want stronger long-term context continuity, less repeated backtracking, and safer memory hygiene without external services or account setup."
+  },
+  {
+    "name": "content-extractor",
+    "path": "skills/int-content-extractor/SKILL.md",
+    "description": "Extract high-authority content assets from raw coaching transcripts. Use when processing coaching call transcripts, session recordings, or raw coaching notes into publishable content. Triggers on: extract content from transcript, process coaching call, turn this transcript into content, content from session, coaching transcript. Outputs a 60-second YouTube Short script, an insight-dense newsletter, and a LinkedIn/Facebook post — all from a single transcript."
+  },
+  {
+    "name": "int-crm-sync",
+    "path": "skills/int-crm-sync/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "daily-briefing",
+    "path": "skills/int-daily-briefing/SKILL.md",
+    "description": "Morning briefing generator for Jake. Aggregates market news, GHL pipeline updates, ClickUp tasks due today, and Google Calendar events. Use when Jake asks for a morning briefing, daily summary, or \"what's on my plate today\". Outputs a concise, scannable daily briefing."
+  },
+  {
+    "name": "email-triage",
+    "path": "skills/int-email-triage/SKILL.md",
+    "description": "AI email classification and priority routing for Jake's RE business. Reads inbox, classifies each email by type and urgency, surfaces the ones that need action, and drafts responses for approval. Use when Jake says \"check my email\", \"what emails need attention\", \"triage my inbox\", or \"any important emails\". Never sends email directly — always drafts for Jake to review."
+  },
+  {
+    "name": "int-food-log",
+    "path": "skills/int-food-log/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "gps-coaching",
+    "path": "skills/int-gps-coaching/SKILL.md",
+    "description": "Jake's personal GPS business coaching system. Use when Jake asks for a coaching session, weekly check-in, accountability review, business strategy discussion, or when he wants to work through a decision, constraint, or goal using the GPS (Goals, Priorities, Standards) framework. Triggers on: coaching session, GPS check-in, weekly review, business coach, accountability, what should I focus on, help me think through this, I'm stuck on my business."
+  },
+  {
+    "name": "int-hiring",
+    "path": "skills/int-hiring/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "int-home-assistant",
+    "path": "skills/int-home-assistant/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "int-marketplace-monitor",
+    "path": "skills/int-marketplace-monitor/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "int-meds-tracker",
+    "path": "skills/int-meds-tracker/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "int-meeting-prep-briefing",
+    "path": "skills/int-meeting-prep-briefing/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "meeting-prep",
+    "path": "skills/int-meeting-prep/SKILL.md",
+    "description": "Pre-meeting briefing generator. Given a meeting name, attendee, or calendar event, researches the person/company, pulls relevant deal history from GHL, and generates talking points + agenda. Use when Jake has a call coming up and wants to be prepared. Triggers on \"prep me for my call with X\", \"meeting prep\", \"what do I know about X before my call\"."
+  },
+  {
+    "name": "int-mission-control",
+    "path": "skills/int-mission-control/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "nano-pdf",
+    "path": "skills/int-nano-pdf/SKILL.md",
+    "description": "Edit PDFs with natural-language instructions using the nano-pdf CLI."
+  },
+  {
+    "name": "online-course-creator",
+    "path": "skills/int-online-course-creator/SKILL.md",
+    "description": "The complete system for designing, building, launching, and scaling profitable online courses. From market research to six-figure launches. Covers offer design, curriculum creation, video production, funnel building, email sequences, paid advertising (Facebook, YouTube, Google), organic marketing, community building, and scaling strategies. Use when someone wants to create, launch, or grow an online course business."
+  },
+  {
+    "name": "pdf-co",
+    "path": "skills/int-pdf-co/SKILL.md",
+    "description": "|"
+  },
+  {
+    "name": "pdf",
+    "path": "skills/int-pdf/SKILL.md",
+    "description": "Comprehensive PDF manipulation toolkit for extracting text and tables, creating new PDFs, merging/splitting documents, and handling forms. When Claude needs to fill in a PDF form or programmatically process, generate, or analyze PDF documents at scale."
+  },
+  {
+    "name": "postiz",
+    "path": "skills/int-postiz/SKILL.md",
+    "description": "Postiz is a tool to schedule social media and chat posts to 28+ channels X, LinkedIn, LinkedIn Page, Reddit, Instagram, Facebook Page, Threads, YouTube, Google My Business, TikTok, Pinterest, Dribbble, Discord, Slack, Kick, Twitch, Mastodon, Bluesky, Lemmy, Farcaster, Telegram, Nostr, VK, Medium, Dev.to, Hashnode, WordPress, ListMonk"
+  },
+  {
+    "name": "int-privacy-checker",
+    "path": "skills/int-privacy-checker/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "reddit-scrapper",
+    "path": "skills/int-reddit-scraper/SKILL.md",
+    "description": ">-"
+  },
+  {
+    "name": "remotion-video-toolkit",
+    "path": "skills/int-remotion-video/SKILL.md",
+    "description": "Complete toolkit for programmatic video creation with Remotion + React. Covers animations, timing, rendering (CLI/Node.js/Lambda/Cloud Run), captions, 3D, charts, text effects, transitions, and media handling. Use when writing Remotion code, building video generation pipelines, or creating data-driven video templates."
+  },
+  {
+    "name": "runware",
+    "path": "skills/int-runware/SKILL.md",
+    "description": "Generate images using Runware API with access to thousands of models from CivitAI. Supports text-to-image, image-to-image, inpainting, ControlNet, LoRA, and advanced features."
+  },
+  {
+    "name": "slack",
+    "path": "skills/int-slack/SKILL.md",
+    "description": "Use when you need to control Slack from Clawdbot via the slack tool, including reacting to messages or pinning/unpinning items in Slack channels or DMs."
+  },
+  {
+    "name": "task-prioritizer",
+    "path": "skills/int-task-prioritizer/SKILL.md",
+    "description": "Eisenhower matrix + revenue impact scoring for daily task prioritization. Pulls tasks from ClickUp, scores them, and gives Jake a ranked list of what to actually work on today. Use when Jake asks \"what should I work on today\", \"prioritize my tasks\", \"what's most important right now\", or feels overwhelmed by the list."
+  },
+  {
+    "name": "twitter",
+    "path": "skills/int-twitter/SKILL.md",
+    "description": "Scrape and research Twitter/X profiles, tweets, and hashtags using the Scrape Creators API. Use when Jake wants to research a person, pull recent tweets from an account, search hashtags, or analyze what competitors are posting. No Twitter API key needed."
+  },
+  {
+    "name": "upwork-applicant-review",
+    "path": "skills/int-upwork-review/SKILL.md",
+    "description": "Pull all applicants from a Upwork job posting, score and rank them with AI, and export to Google Sheets. Use when Jake posts a job on Upwork and wants to review + rank applicants. Triggers on: review upwork applicants, rank upwork proposals, who applied on Upwork, process Upwork candidates."
+  },
+  {
+    "name": "int-voice-tts",
+    "path": "skills/int-voice-tts/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "investor-report-generator",
+    "path": "skills/investor-report/SKILL.md",
+    "description": "Draft LP/JV investor updates with capital, timeline, and next steps. Use when Jake needs an investor letter, loom script, or report pulled from project finance data."
+  },
+  {
+    "name": "jv-split-tracker",
+    "path": "skills/jv-split-tracker/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "kpi-benchmark-reporter",
+    "path": "skills/kpi-benchmark-reporter/SKILL.md",
+    "description": "Benchmark portfolio KPIs against industry standards each month. Use when someone asks \"how do our operations compare\" or needs a KPI briefing that highlights where occupancy, renewal rate, maintenance cost per unit, delinquency, or response times beat or lag targets, along with recommended fixes."
+  },
+  {
+    "name": "kpi-tracker",
+    "path": "skills/kpi-tracker/SKILL.md",
+    "description": "Calculate and narrate weekly KPI dashboards (offers, win rate, profit, speed). Use when Jake asks for KPI status, needs dashboard copy, or wants to compare against targets."
+  },
+  {
+    "name": "lead-auto-qualifier",
+    "path": "skills/lead-auto-qualifier/SKILL.md",
+    "description": "Score and qualify inbound real estate leads against buy box criteria including motivation, timeline, equity, property condition, and location. Use when processing new leads from any source (website, phone, referrals) to determine quality, urgency, and next actions. Outputs a scored lead with recommended follow-up priority and disqualified leads with reasoning."
+  },
+  {
+    "name": "lead-orchestrator",
+    "path": "skills/lead-orchestrator/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "lead-paint-cert-tracker",
+    "path": "skills/lead-paint-cert-tracker/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "lead-source-roi-tracker",
+    "path": "skills/lead-source-roi/SKILL.md",
+    "description": "Analyze marketing channel performance (cost per lead/deal, ROI, reallocation ideas). Use when Jake asks which channels deserve more budget or why acquisition cost is drifting."
+  },
+  {
+    "name": "lease-generator",
+    "path": "skills/lease-generator/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "lease-option-structurer",
+    "path": "skills/lease-option-structurer/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "lease-renewal",
+    "path": "skills/lease-renewal/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "lender-package-on-demand",
+    "path": "skills/lender-package-on-demand/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "lender-package",
+    "path": "skills/lender-package/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "listing-description-generator",
+    "path": "skills/listing-description-generator/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "loi-generator",
+    "path": "skills/loi-generator/SKILL.md",
+    "description": "Generate Letters of Intent for commercial or residential acquisitions. Supports cash, conventional financing, seller finance, sub-to, and wrap terms. Inputs: buyer entity, seller/broker, property, offer price, terms, due diligence period, closing timeline. Outputs: professional LOI with all standard sections."
+  },
+  {
+    "name": "maintain",
+    "path": "skills/maintain/SKILL.md",
+    "description": "|"
+  },
+  {
+    "name": "market-exit-timing-advisor",
+    "path": "skills/market-exit-timing-advisor/SKILL.md",
+    "description": "Decide whether to sell, refi, or hold an asset by modeling timelines, market signals, and tax impacts. Use when a user asks \"should we exit now\", \"what's the best month to sell\", \"hold vs sell scenario\", or needs a memo for investors about exit timing."
+  },
+  {
+    "name": "market-rent-bot",
+    "path": "skills/market-rent-bot/SKILL.md",
+    "description": "Estimate market rent for a subject property by scraping Rentometer, Zillow rentals, and Craigslist. Outputs rent range (low/median/high), comparable rentals list, and rent-to-price ratio. Use when underwriting a rental, BRRRR, or buy-and-hold deal."
+  },
+  {
+    "name": "market-snapshot-report",
+    "path": "skills/market-snapshot/SKILL.md",
+    "description": "Produce weekly market snapshots (listings, pendings, price change, DOM). Use when Jake wants quick market intel for content, client briefings, or acquisition decisions."
+  },
+  {
+    "name": "market-velocity-report",
+    "path": "skills/market-velocity-report/SKILL.md",
+    "description": "Generate a weekly market velocity analysis showing how fast a real estate market is moving. Tracks new listings, pending, sold, price changes, DOM trends, absorption rate, and months of inventory. Outputs a velocity score (hot/warm/cool/cold) with week-over-week deltas. Use when an investor asks how hot the market is, wants market velocity data, or needs to know if conditions are improving or worsening. Triggers on: market velocity, how hot is the market, absorption rate, months of inventory, market speed, market conditions."
+  },
+  {
+    "name": "marketplace-monitor",
+    "path": "skills/marketplace-monitor/SKILL.md",
+    "description": "Monitor Facebook Marketplace, Craigslist, Zillow FSBO, and other listing platforms for off-market real estate deals, For Sale By Owner properties, and wholesale opportunities. Use when sourcing deals outside the MLS, finding motivated sellers, or building a pipeline of off-market inventory. Outputs filtered leads with seller contact info and deal potential assessment."
+  },
+  {
+    "name": "materials-list",
+    "path": "skills/materials-list/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "media-ingest",
+    "path": "skills/media-ingest/SKILL.md",
+    "description": "|"
+  },
+  {
+    "name": "meeting-ingestion",
+    "path": "skills/meeting-ingestion/SKILL.md",
+    "description": "|"
+  },
+  {
+    "name": "meeting-notes",
+    "path": "skills/meeting-notes/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "meeting-prep",
+    "path": "skills/meeting-prep/SKILL.md",
+    "description": "Generate a pre-meeting briefing for Jake McKinney before sales calls, discovery calls, client meetings, or investor conversations at The Real Estate Reset. Researches the attendee, pulls relevant deal history from GHL, suggests talking points, and flags key context. Use when Jake has a call coming up and needs to prep. Triggers on: prep for my call, meeting brief, who am I talking to, call prep, prep for [name], what do I know about [person], briefing for [meeting name]."
+  },
+  {
+    "name": "mf-underwriter",
+    "path": "skills/mf-underwriter/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "mf-underwriting",
+    "path": "skills/mf-underwriting/SKILL.md",
+    "description": "Full-stack multifamily underwriting workflow for 5+ unit assets. Use when you need to turn a rent roll, T12, and debt terms into normalized NOI, DSCR, return on cost, break-even occupancy, and scenario-ready investor summaries."
+  },
+  {
+    "name": "minion-orchestrator",
+    "path": "skills/minion-orchestrator/SKILL.md",
+    "description": "|"
+  },
+  {
+    "name": "monthly-pnl-report",
+    "path": "skills/monthly-pnl/SKILL.md",
+    "description": "Produce monthly property P&L snapshots. Use when Jake requests income/expense rollups, category deltas, or YTD vs prior-month comparisons."
+  },
+  {
+    "name": "move-in-out-inspection",
+    "path": "skills/move-in-out-inspection/SKILL.md",
+    "description": "Generate digital move-in and move-out inspection reports with photo proof, condition scoring, damages, and deposit recommendations. Use when onboarding a new tenant, performing interim inspections, or reconciling deposits at move-out."
+  },
+  {
+    "name": "move-in-out-inspector",
+    "path": "skills/move-in-out-inspector/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "multi-entity-cash-flow-forecaster",
+    "path": "skills/multi-entity-cash-flow-forecaster/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "neighborhood-scoring",
+    "path": "skills/neighborhood-scoring/SKILL.md",
+    "description": "Score any neighborhood 1-100 for real estate investment potential. Evaluates schools, crime, income, population growth, job growth, permits, walkability, transit, and rent-to-price ratio. Produces a composite score with category breakdowns and an investment thesis. Use when an investor wants to evaluate a specific zip code or neighborhood before buying, or compare neighborhoods. Triggers on: neighborhood score, score this zip, investment potential, neighborhood analysis, is this a good neighborhood to invest, area analysis."
+  },
+  {
+    "name": "noi-analyzer",
+    "path": "skills/noi-analyzer/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "note-due-diligence",
+    "path": "skills/note-due-diligence/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "note-investing-analyzer",
+    "path": "skills/note-investing-analyzer/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "note-portfolio-tracker",
+    "path": "skills/note-portfolio-tracker/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "note-sale-readiness",
+    "path": "skills/note-sale-readiness/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "note-servicer-comparison",
+    "path": "skills/note-servicer-comparison/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "note-tape-screener",
+    "path": "skills/note-tape-screener/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "note-tape-sourcing",
+    "path": "skills/note-tape-sourcing/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "note-workout-strategy",
+    "path": "skills/note-workout-strategy/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "note-yield-calculator",
+    "path": "skills/note-yield-calculator/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "offer-letter-drip",
+    "path": "skills/offer-letter-drip/SKILL.md",
+    "description": "Generate and manage offer letter campaigns for off-market sellers. Creates personalized offer letters (initial + 3 follow-ups) with cash, creative finance, and hybrid angles. Supports mail merge for bulk sends. Use when targeting off-market properties with direct mail or personalized letter campaigns."
+  },
+  {
+    "name": "orchestrator",
+    "path": "skills/orchestrator/SKILL.md",
+    "description": "Master routing skill for Jake McKinney's AI operation. Use when someone asks what you can do, wants to find the right skill, needs help figuring out where to start, gives a vague request, or needs a multi-step workflow. Routes to the correct specialized skill(s) in the correct order with the correct context. Triggers on: help me with, where do I start, I need to, what should I do first, vague requests, multi-step workflows."
+  },
+  {
+    "name": "permit-activity-monitor",
+    "path": "skills/permit-activity-monitor/SKILL.md",
+    "description": "Monitor building permit activity as a leading indicator of neighborhood change, new supply, and investor activity. Tracks new construction, renovation, and demolition permits by city/county. Use when an investor wants to spot emerging neighborhoods, track development pipeline, or understand new supply pressure. Triggers on: permit activity, building permits, new construction permits, permit monitor, what's being built, development activity, permit trends."
+  },
+  {
+    "name": "permit-tracker",
+    "path": "skills/permit-tracker/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "perplexity-research",
+    "path": "skills/perplexity-research/SKILL.md",
+    "description": "Brain-augmented web research. Sends brain context about a topic to Perplexity, which searches the web with citations and returns what is NEW vs what the brain already knows. Use for entity enrichment, current-state checks, deal monitoring, and freshness deltas. NOT for simple URL fetches (use web_fetch) or brain-only queries (use gbrain query)."
+  },
+  {
+    "name": "poa-expiration-tracker",
+    "path": "skills/poa-expiration-tracker/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "portfolio-dashboard",
+    "path": "skills/portfolio-dashboard/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "proactive-agent",
+    "path": "skills/proactive-agent/SKILL.md",
+    "description": "Transform AI agents from task-followers into proactive partners that anticipate needs and continuously improve. Now with WAL Protocol, Working Buffer, Autonomous Crons, and battle-tested patterns. Part of the Hal Stack 🦞"
+  },
+  {
+    "name": "progress-photo-tracker",
+    "path": "skills/progress-photo-tracker/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "project-timeline",
+    "path": "skills/project-timeline/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "punch-list",
+    "path": "skills/punch-list/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "purchase-agreement-generator",
+    "path": "skills/purchase-agreement-generator/SKILL.md",
+    "description": "Generate residential purchase agreements with standard contingency language. Inputs: buyer/seller names, property address, purchase price, earnest money, closing date, contingencies, financing type. Outputs: complete formatted agreement ready for .docx conversion."
+  },
+  {
+    "name": "query",
+    "path": "skills/query/SKILL.md",
+    "description": "|"
+  },
+  {
+    "name": "re-ad-copy",
+    "path": "skills/re-ad-copy/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "re-adaptive-follow-up",
+    "path": "skills/re-adaptive-follow-up/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "re-addendum-builder",
+    "path": "skills/re-addendum-builder/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "agent-outreach-automator",
+    "path": "skills/re-agent-outreach/SKILL.md",
+    "description": "Automate outreach to listing agents for off-market and pre-market deals. Generates email templates, call scripts, and follow-up sequences to build agent relationships and get early access to deals. Use when building an agent referral network or targeting agents with specific listings."
+  },
+  {
+    "name": "re-ai-cold-caller",
+    "path": "skills/re-ai-cold-caller/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "ai-creative-strategist",
+    "path": "skills/re-ai-creative-strategist/SKILL.md",
+    "description": "Your AI creative director and strategic thinking partner. Use for ANY creative challenge - campaigns, naming, concepts, angles, visual direction, messaging, or when you're stuck and need fresh ideas. Researches, ideates, challenges assumptions, and thinks outside the box. Triggers on: creative strategy, brainstorm, campaign idea, creative brief, I'm stuck, what's the angle, help me think through this. Outputs strategic recommendations, creative concepts, and when needed, visual previews."
+  },
+  {
+    "name": "re-ai-dispo-bot",
+    "path": "skills/re-ai-dispo-bot/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "ai-image-generation",
+    "path": "skills/re-ai-image-gen/SKILL.md",
+    "description": "Execute AI image generation with optimal quality. Use when you need to generate images. Triggers on: generate image, create visual, product shot. Outputs generated images for feedback and iteration."
+  },
+  {
+    "name": "re-ai-lease-analyzer",
+    "path": "skills/re-ai-lease-analyzer/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "ai-product-photo",
+    "path": "skills/re-ai-product-photo/SKILL.md",
+    "description": "Specialized skill for AI product photography. Use when you need professional product shots, hero images, lifestyle photography, or e-commerce visuals. Triggers on: product shot, hero image, e-commerce photo. Outputs production-ready product photography."
+  },
+  {
+    "name": "ai-product-video",
+    "path": "skills/re-ai-product-video/SKILL.md",
+    "description": "Specialized skill for AI product video generation. Use when you need product reveals, animated product shots, hero video banners, or e-commerce video content. Triggers on: product video, product reveal, animate product, hero video. Outputs professional product videos."
+  },
+  {
+    "name": "re-ai-sms-responder",
+    "path": "skills/re-ai-sms-responder/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "ai-social-graphics",
+    "path": "skills/re-ai-social-graphics/SKILL.md",
+    "description": "Specialized skill for social media graphics and thumbnails. Use when you need Instagram posts, YouTube thumbnails, LinkedIn graphics, Twitter images, or ad creatives. Triggers on: social graphic, Instagram post, YouTube thumbnail, LinkedIn image. Outputs platform-optimized graphics."
+  },
+  {
+    "name": "ai-talking-head",
+    "path": "skills/re-ai-talking-head/SKILL.md",
+    "description": "Specialized skill for AI talking head and lip-sync video generation. Use when you need presenter videos, UGC-style content, or lip-synced avatars. Triggers on: talking head, presenter video, lip sync, UGC video. Outputs professional talking head videos."
+  },
+  {
+    "name": "re-appointment-bot-builder",
+    "path": "skills/re-appointment-bot-builder/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "re-appointment-setter",
+    "path": "skills/re-appointment-setter/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "re-arv-calculator",
+    "path": "skills/re-arv-calculator/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "re-arv-drift-alert",
+    "path": "skills/re-arv-drift-alert/SKILL.md",
+    "description": "Monitor comp sales after a real estate deal has been underwritten and alert when ARV has shifted more than a threshold (default 5%). Prevents stale underwrites on active deals under contract or in due diligence. Use when ARV was set weeks/months ago, checking if market moved before closing, or when wanting automated comp refresh. Triggers on: check my ARV, has the market moved on this deal, re-run comps, ARV drift check, market shifted since I underwrote this, refresh comps, stale ARV."
+  },
+  {
+    "name": "re-assignment-contract",
+    "path": "skills/re-assignment-contract/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "re-assignment-fee-calc",
+    "path": "skills/re-assignment-fee-calc/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "re-auction-monitor",
+    "path": "skills/re-auction-monitor/SKILL.md",
+    "description": "Track courthouse steps, online auctions (Hubzu, Auction.com, XOME, RealtyBid), and tax sales for deals in target real estate markets. Calculates bid limits, flags opening bids below threshold, and logs upcoming auctions with deal criteria. Use when monitoring foreclosure auctions, courthouse auctions, or tax sales. Triggers on: auction monitor, courthouse auction, Hubzu, auction.com, XOME, tax sale, foreclosure auction, bid limit, upcoming auctions, track auctions."
+  },
+  {
+    "name": "re-auction-site-monitor",
+    "path": "skills/re-auction-site-monitor/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "re-auto-offer",
+    "path": "skills/re-auto-offer/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "re-bookkeeping",
+    "path": "skills/re-bookkeeping/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "brand-voice",
+    "path": "skills/re-brand-voice/SKILL.md",
+    "description": "Define or extract a consistent brand voice that other skills can use. Two modes - Extract (analyze existing content you're proud of) or Build (strategically construct a voice from scratch). Use when starting a project, when copy sounds generic, or when output needs to sound like a specific person/brand. Triggers on: what's my voice, analyze my brand, help me define my voice, make this sound like me, voice guide, brand personality. Outputs a voice profile that can be fed into direct-response-copy and other content skills."
+  },
+  {
+    "name": "re-buyer-followup",
+    "path": "skills/re-buyer-followup/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "re-buyer-list",
+    "path": "skills/re-buyer-list/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "re-buyer-tire-kicker",
+    "path": "skills/re-buyer-tire-kicker/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "re-cap-rate-tracker",
+    "path": "skills/re-cap-rate-tracker/SKILL.md",
+    "description": "Cap rate tracker (#87). Aggregate sale comps, appraisals, and broker surveys to show live cap rate trends by market, asset class, and deal profile."
+  },
+  {
+    "name": "re-cash-buyer-finder",
+    "path": "skills/re-cash-buyer-finder/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "re-cash-flow-forecaster",
+    "path": "skills/re-cash-flow-forecaster/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "re-cash-offer-analyzer",
+    "path": "skills/re-cash-offer-analyzer/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "change-order-manager",
+    "path": "skills/re-change-order/SKILL.md",
+    "description": "Track and approve change orders with cost impact analysis. Use when a contractor requests additional work or changes scope mid-rehab. Logs change orders, calculates budget impact, flags approval status, and keeps a running total against original budget."
+  },
+  {
+    "name": "re-closing-checklist",
+    "path": "skills/re-closing-checklist/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "re-commercial-lease-analyzer",
+    "path": "skills/re-commercial-lease-analyzer/SKILL.md",
+    "description": "Commercial lease analyzer (#86). Parse PDF/Word leases, extract economic terms, options, pass-throughs, exclusives, and risk items for retail/office/industrial assets. Use when reviewing tenant leases or drafting LOI negotiation notes."
+  },
+  {
+    "name": "re-comp-pull",
+    "path": "skills/re-comp-pull/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "re-competitor-tracker",
+    "path": "skills/re-competitor-tracker/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "re-compliance-audit",
+    "path": "skills/re-compliance-audit/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "content-atomizer",
+    "path": "skills/re-content-atomizer/SKILL.md",
+    "description": "Transform one piece of content into platform-optimized assets across LinkedIn, Twitter/X, Instagram, TikTok, and YouTube. Use when someone has existing content (blog post, newsletter, podcast, video) and wants to maximize distribution. Covers format specs, hook formulas, algorithm signals, and creator-tested patterns for each platform. Triggers on: repurpose this, turn this into social posts, atomize this content, create social content from, LinkedIn post from this, thread from this. Outputs platform-specific content ready to publish."
+  },
+  {
+    "name": "re-content-calendar",
+    "path": "skills/re-content-calendar/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "content-ideation",
+    "path": "skills/re-content-ideation/SKILL.md",
+    "description": "Monthly content ideation for newsletters, Facebook posts, and LinkedIn posts. Use when brainstorming content topics, planning monthly content, finding ideas for posts or newsletter issues, or batching content ideas. Triggers on: brainstorm content ideas, what should I write about, plan next month's content, ideate topics, find newsletter ideas, LinkedIn post ideas, Facebook post ideas."
+  },
+  {
+    "name": "re-contract-clause-extractor",
+    "path": "skills/re-contract-clause-extractor/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "re-contract-generator",
+    "path": "skills/re-contract-generator/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "re-contractor-bid-analyzer",
+    "path": "skills/re-contractor-bid-analyzer/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "re-contractor-checkin",
+    "path": "skills/re-contractor-checkin/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "contractor-finder-scorer",
+    "path": "skills/re-contractor-finder/SKILL.md",
+    "description": "Find, evaluate, and score contractors for real estate rehab projects. Use when someone needs help finding contractors, comparing bids, checking contractor quality, scoring subcontractors (GC, electricians, plumbers, HVAC, roofers, etc.), or managing contractor vetting workflows. Triggers on: find a contractor, contractor comparison, score contractors, contractor bids, which contractor should I use, how to vet a contractor, contractor review, subcontractor."
+  },
+  {
+    "name": "contractor-scorecard",
+    "path": "skills/re-contractor-scorecard/SKILL.md",
+    "description": "Score and track contractors after a rehab project. Rate on quality, reliability, communication, pricing, and professionalism. Builds a scored contractor database you can reference before hiring. Use when closing out a project, deciding whether to rehire a sub, or comparing bids from multiple contractors."
+  },
+  {
+    "name": "re-creative-finance-dashboard",
+    "path": "skills/re-creative-finance-dashboard/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "re-creative-finance-narrative",
+    "path": "skills/re-creative-finance-narrative/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "re-creative-finance-seller-scripts",
+    "path": "skills/re-creative-finance-seller-scripts/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "re-creative-finance-tc",
+    "path": "skills/re-creative-finance-tc/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "re-creative-offers",
+    "path": "skills/re-creative-offers/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "re-d4d-route",
+    "path": "skills/re-d4d-route/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "re-daily-mls-feed",
+    "path": "skills/re-daily-mls-feed/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "re-deal-case-study",
+    "path": "skills/re-deal-case-study/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "re-deal-email",
+    "path": "skills/re-deal-email/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "re-deal-pipeline",
+    "path": "skills/re-deal-pipeline/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "re-deal-storytelling",
+    "path": "skills/re-deal-storytelling/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "re-demo-playbook",
+    "path": "skills/re-demo-playbook/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "re-direct-mail",
+    "path": "skills/re-direct-mail/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "direct-response-copy",
+    "path": "skills/re-direct-response-copy/SKILL.md",
+    "description": "Write copy that converts. Use when writing landing pages, emails, sales copy, headlines, CTAs, social posts, or any persuasive content. Triggers on: make this convert, write copy for X, help me sell X, punch this up, write a landing page, write sales copy. Produces internet-native copy that sounds like a smart friend explaining something while quietly deploying every persuasion principle in the book. Includes complete reference material from Schwartz, Hopkins, Ogilvy, Halbert, Caples, Sugarman, and Collier."
+  },
+  {
+    "name": "re-dispo-comps",
+    "path": "skills/re-dispo-comps/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "re-dispo-matcher",
+    "path": "skills/re-dispo-matcher/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "re-dispo-urgency",
+    "path": "skills/re-dispo-urgency/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "re-disposition-crm",
+    "path": "skills/re-disposition-crm/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "re-distressed-scraper",
+    "path": "skills/re-distressed-scraper/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "re-dom-tracker",
+    "path": "skills/re-dom-tracker/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "draw-schedule-manager",
+    "path": "skills/re-draw-schedule/SKILL.md",
+    "description": "Create and manage contractor draw schedules tied to project milestones for real estate rehabs. Use when setting up payment milestones for a rehab project, tracking contractor draws, verifying milestone completion before releasing funds, or managing a draw schedule with a hard money lender. Triggers on: draw schedule, contractor payments, milestone payments, rehab draws, release funds, hard money draw, construction draw, payment schedule contractor."
+  },
+  {
+    "name": "re-driving-for-dollars",
+    "path": "skills/re-driving-for-dollars/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "re-email-campaign",
+    "path": "skills/re-email-campaign/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "re-email-drip",
+    "path": "skills/re-email-drip/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "email-sequences",
+    "path": "skills/re-email-sequences/SKILL.md",
+    "description": "Build email sequences that convert subscribers into customers. Use when you have a lead magnet and need a welcome sequence, nurture sequence, or sales sequence. Covers welcome, nurture, conversion, launch, and re-engagement sequences. Triggers on: write welcome emails, email sequence for, nurture sequence, convert my list, onboarding emails, launch sequence, drip campaign, email funnel. Outputs complete email sequences with subject lines, timing, and full copy."
+  },
+  {
+    "name": "re-emergency-protocol",
+    "path": "skills/re-emergency-protocol/SKILL.md",
+    "description": "Emergency protocol manager (#83). Generate step-by-step response plans for on-property emergencies (fire, gas leak, flooding, break-in) with escalation trees, resident comms, and after-action logging."
+  },
+  {
+    "name": "re-emergency-response",
+    "path": "skills/re-emergency-response/SKILL.md",
+    "description": "Emergency Response Protocol System (#150). Pre-defined SOP + automation for flood, fire, gas leak, no heat, lockout, and major electrical events — instant tenant + vendor + PM response chain."
+  },
+  {
+    "name": "re-entity-structuring",
+    "path": "skills/re-entity-structuring/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "re-eviction-notice",
+    "path": "skills/re-eviction-notice/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "re-expired-listings-hunter",
+    "path": "skills/re-expired-listings-hunter/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "re-expired-listings-scraper",
+    "path": "skills/re-expired-listings-scraper/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "re-flip-listing",
+    "path": "skills/re-flip-listing/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "follow-up-sequence-manager",
+    "path": "skills/re-follow-up-sequence/SKILL.md",
+    "description": "Build and manage automated multi-touch follow-up sequences for real estate leads. Generates SMS, email, and direct mail sequences with timing, personalization, and CRM sync. Use when creating follow-up campaigns for motivated sellers, buyers, or leads."
+  },
+  {
+    "name": "re-hard-money-comparator",
+    "path": "skills/re-hard-money-comparator/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "re-hoa-analyzer",
+    "path": "skills/re-hoa-analyzer/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "re-inspection-converter",
+    "path": "skills/re-inspection-converter/SKILL.md",
+    "description": "Convert a home inspection report (PDF, text, or pasted notes) into a clean itemized rehab scope of work with cost estimates per line item. Separates must-fix items from optional upgrades. Output is contractor-ready for bidding. Use when you have an inspection report and need a fast SOW and budget to underwrite a deal or negotiate repairs. Triggers on: convert this inspection, turn inspection into scope, inspection to SOW, what does this inspection report mean for rehab cost, inspection scope, inspection to budget."
+  },
+  {
+    "name": "re-insurance-review",
+    "path": "skills/re-insurance-review/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "re-insurance-tracker",
+    "path": "skills/re-insurance-tracker/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "re-investor-data-stack",
+    "path": "skills/re-investor-data-stack/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "re-investor-heatmap",
+    "path": "skills/re-investor-heatmap/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "re-investor-report",
+    "path": "skills/re-investor-report/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "re-invoice-processor",
+    "path": "skills/re-invoice-processor/SKILL.md",
+    "description": "AI Invoice Processor & Work Order Reconciler (#151). Vendor sends invoice via email — AI extracts data, matches to open work order, flags discrepancies, and routes for payment approval."
+  },
+  {
+    "name": "re-jv-agreement",
+    "path": "skills/re-jv-agreement/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "keyword-research",
+    "path": "skills/re-keyword-research/SKILL.md",
+    "description": "Strategic keyword research without expensive tools. Use when someone needs content strategy, topic ideas, SEO planning, or asks what should I write about. Uses the 6 Circles Method to expand from seed keywords, clusters into content pillars, and maps to a prioritized content plan. Triggers on: keyword research for X, content strategy for X, what topics should I cover, SEO strategy, content calendar, topic clusters. Outputs prioritized keyword clusters with content recommendations."
+  },
+  {
+    "name": "re-kpi-dashboard",
+    "path": "skills/re-kpi-dashboard/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "re-lead-data-stack",
+    "path": "skills/re-lead-data-stack/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "re-lead-forge-attorney",
+    "path": "skills/re-lead-forge-attorney/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "re-lead-forge-investigator",
+    "path": "skills/re-lead-forge-investigator/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "re-lead-forge-judge",
+    "path": "skills/re-lead-forge-judge/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "lead-magnet",
+    "path": "skills/re-lead-magnet/SKILL.md",
+    "description": "Generate compelling lead magnet concepts that build lists and convert to paid offers. Use when someone needs top-of-funnel ideas, wants to grow their email list, or asks what should I give away for free. Triggers on: lead magnet ideas for X, how do I build my list, what freebie should I create, top of funnel for X, opt-in ideas, grow my email list. Outputs 3-5 lead magnet concepts with hooks, formats, and clear bridges to the paid offer."
+  },
+  {
+    "name": "re-lead-qualifier",
+    "path": "skills/re-lead-qualifier/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "Lead Scorer",
+    "path": "skills/re-lead-scorer/SKILL.md",
+    "description": "Score and qualify leads using customizable criteria. Prioritize your pipeline by fit, intent, and engagement to focus on deals most likely to close."
+  },
+  {
+    "name": "re-lease-generator",
+    "path": "skills/re-lease-generator/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "re-lease-option-manager",
+    "path": "skills/re-lease-option-manager/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "re-lease-option",
+    "path": "skills/re-lease-option/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "re-lien-search",
+    "path": "skills/re-lien-search/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "re-list-timing",
+    "path": "skills/re-list-timing/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "re-listing-description",
+    "path": "skills/re-listing-description/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "re-listing-marketing",
+    "path": "skills/re-listing-marketing/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "re-loi-generator",
+    "path": "skills/re-loi-generator/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "re-maintenance-triage",
+    "path": "skills/re-maintenance-triage/SKILL.md",
+    "description": "Maintenance request triage (#80). Classify inbound maintenance requests by urgency, system, and SLA; dispatch the right vendor or in-house tech; and log the work order with the proper documentation."
+  },
+  {
+    "name": "market-intel-brief",
+    "path": "skills/re-market-intel/SKILL.md",
+    "description": "Generate a weekly Market Intelligence Brief for real estate investors. Pulls distressed property additions, cash buyer activity, days-on-market trends, and competition intelligence for a target market. Use when an investor asks for their weekly market update, market brief, or intelligence report. Triggers on: market brief, weekly market update, market intel, what's happening in my market, distressed properties, cash buyer activity, DOM trends."
+  },
+  {
+    "name": "re-market-rent-analyzer",
+    "path": "skills/re-market-rent-analyzer/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "re-market-rent",
+    "path": "skills/re-market-rent/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "re-market-report",
+    "path": "skills/re-market-report/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "re-market-trends",
+    "path": "skills/re-market-trends/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "re-market-velocity",
+    "path": "skills/re-market-velocity/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "material-cost-estimator",
+    "path": "skills/re-material-cost/SKILL.md",
+    "description": "Estimate material costs for real estate rehab and renovation projects. Use when someone needs to price out materials for a flip, rental rehab, or new construction — including flooring, cabinets, countertops, paint, drywall, roofing, windows, plumbing fixtures, electrical supplies, HVAC equipment, and exterior materials. Triggers on: material cost, material estimate, how much does flooring cost, price out materials, supply cost, Home Depot estimate, Lowe's quote, material takeoff, rehab materials."
+  },
+  {
+    "name": "materials-list",
+    "path": "skills/re-materials-list/SKILL.md",
+    "description": "Generate a detailed materials list from a rehab scope of work with quantities, specifications, and estimated costs. Use when building a rehab budget, ordering materials, or preparing for a Home Depot/Lowe's run."
+  },
+  {
+    "name": "re-mls-deal-feed",
+    "path": "skills/re-mls-deal-feed/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "re-multifamily-underwriting",
+    "path": "skills/re-multifamily-underwriting/SKILL.md",
+    "description": "Multifamily underwriting model (#85). Normalize rent rolls and T12s, model NOI/cap/DSCR/value-add scenarios, back into offer price, and produce lender/LP-ready underwriting briefs. Use for 5+ unit MF or mixed-use assets when you need a defendable LOI number."
+  },
+  {
+    "name": "re-negotiation-coach",
+    "path": "skills/re-negotiation-coach/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "re-neighborhood-scoring",
+    "path": "skills/re-neighborhood-scoring/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "re-neighborhood-trends",
+    "path": "skills/re-neighborhood-trends/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "re-new-construction",
+    "path": "skills/re-new-construction/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "newsletter",
+    "path": "skills/re-newsletter/SKILL.md",
+    "description": "Create best-in-class newsletters that people actually want to read. Use when someone needs to write a newsletter edition, develop a newsletter format, or improve their newsletter game. Covers multiple formats - roundup, deep-dive, personal essay, curated links, news briefing. References patterns from Lenny Rachitsky, Morning Brew, Greg Isenberg, Sahil Bloom, The Hustle, and top AI newsletters. Triggers on: write newsletter, newsletter format, help with my newsletter, newsletter edition about X, weekly roundup. Outputs publication-ready newsletter content or format templates."
+  },
+  {
+    "name": "re-noi-analyzer",
+    "path": "skills/re-noi-analyzer/SKILL.md",
+    "description": "Net Operating Income analyzer (#86). Normalize revenue and expenses, benchmark cost ratios, surface add-backs, and explain NOI swings before presenting a deal to lenders or partners."
+  },
+  {
+    "name": "re-note-investing",
+    "path": "skills/re-note-investing/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "re-objection-handler",
+    "path": "skills/re-objection-handler/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "re-offer-blast",
+    "path": "skills/re-offer-blast/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "offer-letter-drip",
+    "path": "skills/re-offer-drip/SKILL.md",
+    "description": "Generate automated offer letter campaigns for distressed property owners. Creates personalized mail merge letters with motivating copy, sent on a drip schedule. Use when targeting off-market sellers, pre-foreclosures, absentee owners, or probate lists."
+  },
+  {
+    "name": "re-offer-letter",
+    "path": "skills/re-offer-letter/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "re-offer-presentation",
+    "path": "skills/re-offer-presentation/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "re-offer-scripts",
+    "path": "skills/re-offer-scripts/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "re-permit-monitor",
+    "path": "skills/re-permit-monitor/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "permit-tracker",
+    "path": "skills/re-permit-tracker/SKILL.md",
+    "description": "Track permit applications, inspections, and approvals by property. Use when managing one or more rehab projects that require permits. Logs permit status, inspection dates, and flags overdue or expiring permits."
+  },
+  {
+    "name": "re-photo-condition",
+    "path": "skills/re-photo-condition/SKILL.md",
+    "description": "Analyze real estate listing photos using vision to estimate property condition grade (A/B/C/D), identify visible rehab needs, and produce a rough budget estimate. No physical inspection needed. Use when pre-screening deals from MLS, Zillow, or driving-for-dollars photos. Triggers on: analyze these photos, what condition is this property in, estimate rehab from photos, photo condition check, rough rehab from listing photos, condition grade, photo analysis."
+  },
+  {
+    "name": "re-portfolio-optimizer",
+    "path": "skills/re-portfolio-optimizer/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "positioning-angles",
+    "path": "skills/re-positioning-angles/SKILL.md",
+    "description": "Find the angle that makes something sell. Use when launching a product, creating a lead magnet, writing a landing page, crafting an offer, or when marketing isn't converting. Triggers on: find angles for X, how should I position X, what's the hook, why isn't this selling, make this stand out, differentiate this, or when copy/landing page work needs a strong angle first. Outputs 3-5 distinct positioning options with headline directions for each."
+  },
+  {
+    "name": "re-postcard-mailer",
+    "path": "skills/re-postcard-mailer/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "re-predictive-scoring",
+    "path": "skills/re-predictive-scoring/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "re-preventive-maintenance",
+    "path": "skills/re-preventive-maintenance/SKILL.md",
+    "description": "Preventive maintenance scheduler (#82). Build rolling maintenance calendars by property, trade, and asset type so critical systems are serviced before they fail."
+  },
+  {
+    "name": "re-price-reduction",
+    "path": "skills/re-price-reduction/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "re-probate-leads",
+    "path": "skills/re-probate-leads/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "progress-photo-tracker",
+    "path": "skills/re-progress-photos/SKILL.md",
+    "description": "Track rehab progress with timestamped photos organized by room and task. Use when managing a property renovation and need to document work-in-progress, compare before/after, or share updates with contractors and investors."
+  },
+  {
+    "name": "project-timeline",
+    "path": "skills/re-project-timeline/SKILL.md",
+    "description": "Generate Gantt-style rehab project timelines from scope of work, crew size, and start date. Sequences trades in the correct order, identifies the critical path, and flags scheduling risks. Use when planning a rehab, estimating completion dates, or coordinating subcontractors."
+  },
+  {
+    "name": "re-proof-of-funds",
+    "path": "skills/re-proof-of-funds/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "re-property-marketing",
+    "path": "skills/re-property-marketing/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "punch-list-generator",
+    "path": "skills/re-punch-list/SKILL.md",
+    "description": "Generate punch lists for real estate rehab projects from photos, inspection notes, or a walkthrough description. Use when a rehab is nearing completion and needs a final checklist, when reviewing contractor work quality, or when creating a room-by-room snag list before releasing final payment. Also useful for pre-listing walkthroughs and move-out inspections. Triggers on: punch list, snag list, final walkthrough, contractor checklist, what's left, rehab completion, property inspection list, pre-listing checklist."
+  },
+  {
+    "name": "re-purchase-agreement",
+    "path": "skills/re-purchase-agreement/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "quality-inspection-checklist",
+    "path": "skills/re-quality-inspection/SKILL.md",
+    "description": "Room-by-room quality inspection checklists for rehab completion. Use when walking a property at any stage of rehab — rough-in, pre-drywall, pre-listing, or final punch list. Generates checklists, tracks pass/fail per item, and creates a punch list from failures."
+  },
+  {
+    "name": "re-quick-underwrite",
+    "path": "skills/re-quick-underwrite/SKILL.md",
+    "description": "Rapid real estate deal analysis in 60 seconds. Calculates MAO, flip profit, rental returns (cap rate, cash-on-cash, GRM), wholesale spread, and a go/no-go recommendation with sensitivity table. Use when evaluating a deal and need fast math. Triggers on: underwrite this deal, quick underwrite, does this deal work, run the numbers on this, MAO for this property, is this a good deal, flip this deal, rental analysis."
+  },
+  {
+    "name": "re-refinance-analyzer",
+    "path": "skills/re-refinance-analyzer/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "re-rent-roll-analyzer",
+    "path": "skills/re-rent-roll-analyzer/SKILL.md",
+    "description": "Rent roll analyzer (#88). Turn messy rent rolls into actionable insights on rent gaps, renewal risk, vacancy exposure, and concession drag."
+  },
+  {
+    "name": "re-roi-tracker",
+    "path": "skills/re-roi-tracker/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "re-self-showing",
+    "path": "skills/re-self-showing/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "re-seller-disclosure",
+    "path": "skills/re-seller-disclosure/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "re-seller-financing",
+    "path": "skills/re-seller-financing/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "re-seller-outreach",
+    "path": "skills/re-seller-outreach/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "re-seller-script",
+    "path": "skills/re-seller-script/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "re-seller-story",
+    "path": "skills/re-seller-story/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "re-seo-blog",
+    "path": "skills/re-seo-blog/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "seo-content",
+    "path": "skills/re-seo-content/SKILL.md",
+    "description": "Create high-quality, SEO-optimized content that ranks AND reads like a human wrote it. Use when turning keyword research into actual content pieces. Takes a target keyword/cluster and produces a complete article optimized for search while avoiding AI-sounding output. Triggers on: write SEO content for X, create article for keyword, write blog post about X, SEO article, content for keyword cluster. Outputs publication-ready content with proper structure, optimization, and human voice."
+  },
+  {
+    "name": "re-skip-trace-enhancer",
+    "path": "skills/re-skip-trace-enhancer/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "re-skip-trace-quality",
+    "path": "skills/re-skip-trace-quality/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "re-skip-trace",
+    "path": "skills/re-skip-trace/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "re-sms-campaign",
+    "path": "skills/re-sms-campaign/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "re-sms-follow-up",
+    "path": "skills/re-sms-follow-up/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "re-sms-templates",
+    "path": "skills/re-sms-templates/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "re-social-content",
+    "path": "skills/re-social-content/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "re-social-selling",
+    "path": "skills/re-social-selling/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "re-subject-to-analyzer",
+    "path": "skills/re-subject-to-analyzer/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "re-tax-delinquency-finder",
+    "path": "skills/re-tax-delinquency-finder/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "re-tax-delinquency-scraper",
+    "path": "skills/re-tax-delinquency-scraper/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "re-tax-reporting",
+    "path": "skills/re-tax-reporting/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "re-tax-strategy",
+    "path": "skills/re-tax-strategy/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "re-tc-document-prep",
+    "path": "skills/re-tc-document-prep/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "re-tc-intro-email",
+    "path": "skills/re-tc-intro-email/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "re-tc-workflow",
+    "path": "skills/re-tc-workflow/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "re-tenant-buyer-pipeline",
+    "path": "skills/re-tenant-buyer-pipeline/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "re-testimonial-collector",
+    "path": "skills/re-testimonial-collector/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "re-title-search",
+    "path": "skills/re-title-search/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "re-transaction-coordinator",
+    "path": "skills/re-transaction-coordinator/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "re-utility-optimizer",
+    "path": "skills/re-utility-optimizer/SKILL.md",
+    "description": "Utility Expense Optimizer (#152). Flags utility anomalies — bills on vacant properties (possible leak), consumption spikes (plumbing issue), and above-average usage patterns across the portfolio."
+  },
+  {
+    "name": "re-vacancy-syndicator",
+    "path": "skills/re-vacancy-syndicator/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "re-value-add-identifier",
+    "path": "skills/re-value-add-identifier/SKILL.md",
+    "description": "Value-add opportunity identifier (#89). Score multifamily assets for renovation upside, rent premiums, ancillary revenue, and expense optimization to focus capital on the highest-return plays."
+  },
+  {
+    "name": "re-vendor-management",
+    "path": "skills/re-vendor-management/SKILL.md",
+    "description": "Vendor management system (#81). Maintain a live roster of maintenance vendors with pricing, response times, compliance documents, and performance scores so dispatch decisions are data-backed."
+  },
+  {
+    "name": "re-vendor-performance",
+    "path": "skills/re-vendor-performance/SKILL.md",
+    "description": "Vendor Performance Tracker (#149). Auto-send post-job surveys, aggregate quality/timeliness/price scores, and maintain a vendor leaderboard for property management operations."
+  },
+  {
+    "name": "re-video-script",
+    "path": "skills/re-video-script/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "re-virtual-deal-room",
+    "path": "skills/re-virtual-deal-room/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "re-voicemail-scripts",
+    "path": "skills/re-voicemail-scripts/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "re-warranty-tracker",
+    "path": "skills/re-warranty-tracker/SKILL.md",
+    "description": "Warranty tracker (#84). Track appliance, system, and contractor warranties by property with expiration alerts, claim instructions, and integration hooks for maintenance routing."
+  },
+  {
+    "name": "re-wholesaling-compliance",
+    "path": "skills/re-wholesaling-compliance/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "re-wrap-mortgage",
+    "path": "skills/re-wrap-mortgage/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "re-youtube-seo",
+    "path": "skills/re-youtube-seo/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "re-zoning-lookup",
+    "path": "skills/re-zoning-lookup/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "real-estate-lead-machine",
+    "path": "skills/real-estate-lead-machine/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "rehab-budget-generator",
+    "path": "skills/rehab-budget-generator/SKILL.md",
+    "description": "Generate detailed rehab budgets for real estate investment properties from a scope of work, photos, or inspection notes. Use when someone needs a rehab cost estimate, renovation budget, fix-and-flip budget, or wants to break down repair costs by category (foundation, roof, electrical, plumbing, HVAC, kitchen, bathrooms, flooring, exterior, landscaping). Outputs itemized line-item budgets with labor, materials, contingency, and totals. Triggers on: rehab budget, renovation estimate, repair costs, fix and flip budget, scope of work cost, what will it cost to fix up, estimate repairs."
+  },
+  {
+    "name": "rehab-budget-tracker",
+    "path": "skills/rehab-budget-tracker/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "rehab-scope-of-work",
+    "path": "skills/rehab-scope-of-work/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "rehab-timeline-optimizer",
+    "path": "skills/rehab-timeline-optimizer/SKILL.md",
+    "description": "Optimize rehab sequencing for fastest completion. Use when planning a renovation project and need to schedule contractors, avoid bottlenecks, and minimize days on market. Outputs a sequenced task list with dependencies and a realistic timeline."
+  },
+  {
+    "name": "rent-collection-tracker",
+    "path": "skills/rent-collection-tracker/SKILL.md",
+    "description": "Track rent invoices, payments, partials, late fees, payment plans, and portfolio-level collection KPIs. Use when reconciling monthly rent, monitoring delinquencies, or preparing owner updates."
+  },
+  {
+    "name": "rent-collection",
+    "path": "skills/rent-collection/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "rent-delinquency-predictor",
+    "path": "skills/rent-delinquency-predictor/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "rent-late-reminder",
+    "path": "skills/rent-late-reminder/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "rent-payment-tracker",
+    "path": "skills/rent-payment-tracker/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "rent-roll-analyzer",
+    "path": "skills/rent-roll-analyzer/SKILL.md",
+    "description": "Turn any rent roll into actionable insights—loss-to-lease, renewal cliffs, vacancy pockets, and unit-by-unit value-add priorities. Use when you need instant visibility into income upside or risk inside a multifamily deal."
+  },
+  {
+    "name": "rental-compliance-calendar",
+    "path": "skills/rental-compliance-calendar/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "repo-architecture",
+    "path": "skills/repo-architecture/SKILL.md",
+    "description": "|"
+  },
+  {
+    "name": "reports",
+    "path": "skills/reports/SKILL.md",
+    "description": "|"
+  },
+  {
+    "name": "rmlo-coordination-workflow",
+    "path": "skills/rmlo-coordination-workflow/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "scope-of-work-generator",
+    "path": "skills/scope-of-work-generator/SKILL.md",
+    "description": "Generate detailed contractor-ready rehab scope of work from property assessment. Inputs: property type, sqft, beds/baths, condition notes per area. Outputs: line-item SOW with description, quantity, unit cost, total per item, category subtotals, grand total with 10% contingency."
+  },
+  {
+    "name": "seller-disclosure-reviewer",
+    "path": "skills/seller-disclosure-reviewer/SKILL.md",
+    "description": "Analyze seller disclosure documents for red flags, negotiation leverage, and risk assessment. Inputs: disclosure text or PDF content. Outputs: green/yellow/red risk assessment per category, negotiation points, estimated repair costs, recommended contingencies."
+  },
+  {
+    "name": "seller-finance-note-creator",
+    "path": "skills/seller-finance-note-creator/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "seller-finance-special-clauses",
+    "path": "skills/seller-finance-special-clauses/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "seller-finance-tape-aggregator",
+    "path": "skills/seller-finance-tape-aggregator/SKILL.md",
+    "description": "Build a clean, buyer-ready tape for seller-finance or wrap notes. Use when someone needs to package performing notes for sale, capital raises, or lender due diligence (\"build a note tape\", \"prepare my seller finance portfolio\", \"bundle these wraps for buyers\")."
+  },
+  {
+    "name": "seller-finance-term-generator",
+    "path": "skills/seller-finance-term-generator/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "seller-financing-calculator",
+    "path": "skills/seller-financing-calculator/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "seller-objection-handler",
+    "path": "skills/seller-objection-handler/SKILL.md",
+    "description": "Real-time objection handling for seller calls and conversations. Contains 50+ battle-tested responses to common seller objections across 7 categories — price, timing, trust, competition, emotional attachment, tenant issues, and repairs. Use during or before seller calls to prepare responses or handle live objections. Outputs 2-3 ranked response options with tone guidance."
+  },
+  {
+    "name": "seller-portal",
+    "path": "skills/seller-portal/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "seller-script",
+    "path": "skills/seller-script/SKILL.md",
+    "description": "Generate customizable motivated seller call scripts for real estate investors. Covers cold calls, warm follow-ups, inbound leads, and specific distress situations (probate, pre-foreclosure, tax delinquent, divorce, vacant, tired landlord). Outputs a complete talk track with opening, rapport, qualification questions, motivation discovery, appointment setting, and closing. Use before making seller calls or when training acquisitions team members."
+  },
+  {
+    "name": "seo-blog-writer",
+    "path": "skills/seo-blog-writer/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "signal-detector",
+    "path": "skills/signal-detector/SKILL.md",
+    "description": "|"
+  },
+  {
+    "name": "skill-creator",
+    "path": "skills/skill-creator/SKILL.md",
+    "description": "|"
+  },
+  {
+    "name": "skillify",
+    "path": "skills/skillify/SKILL.md",
+    "description": "|"
+  },
+  {
+    "name": "skillpack-check",
+    "path": "skills/skillpack-check/SKILL.md",
+    "description": "|"
+  },
+  {
+    "name": "sms-campaign-manager",
+    "path": "skills/sms-campaign-manager/SKILL.md",
+    "description": "|"
+  },
+  {
+    "name": "social-media-content-generator",
+    "path": "skills/social-media-content-generator/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "soul-audit",
+    "path": "skills/soul-audit/SKILL.md",
+    "description": "|"
+  },
+  {
+    "name": "strategic-reading",
+    "path": "skills/strategic-reading/SKILL.md",
+    "description": "Read a book, article, transcript, or case study through the lens of a specific strategic problem you're facing. Produces an applied playbook that maps the source onto the problem and gives short/medium/long-term recommendations. NOT for general book summaries."
+  },
+  {
+    "name": "sub-to-analyzer",
+    "path": "skills/sub-to-analyzer/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "task-prioritizer",
+    "path": "skills/task-prioritizer/SKILL.md",
+    "description": "Prioritize Jake McKinney's task list using the Eisenhower Matrix combined with revenue impact scoring for The Real Estate Reset. Pulls tasks from ClickUp, scores them, and returns a ranked daily action plan. Use when Jake needs to know what to work on first, has too many tasks, wants his day prioritized, or asks what should I focus on. Triggers on: prioritize my tasks, what should I work on, what's most important today, task priority, rank my to-dos, what do I focus on, daily action plan, help me triage my tasks."
+  },
+  {
+    "name": "tax-prep-package-multi-entity",
+    "path": "skills/tax-prep-package-multi-entity/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "tax-prep",
+    "path": "skills/tax-prep/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "tcpa-compliance-monitor",
+    "path": "skills/tcpa-compliance-monitor/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "tenant-communication-bot",
+    "path": "skills/tenant-communication-bot/SKILL.md",
+    "description": "Automate tenant-facing messaging for rent reminders, late notices, maintenance updates, renewal nudges, and broadcast alerts across email, SMS, and voice drops. Use when you need consistent, logged communication without manually rewriting messages."
+  },
+  {
+    "name": "tenant-lease-generator",
+    "path": "skills/tenant-lease-generator/SKILL.md",
+    "description": "Produce state-compliant residential leases, renewals, lease-options, and addenda using structured property + tenant data. Use when drafting a new lease package, issuing a renewal, or updating terms after screening."
+  },
+  {
+    "name": "tenant-onboarding",
+    "path": "skills/tenant-onboarding/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "tenant-screener",
+    "path": "skills/tenant-screener/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "tenant-screening-automator",
+    "path": "skills/tenant-screening-automator/SKILL.md",
+    "description": "Run full-funnel rental applicant screening with credit, background, income, landlord/employer references, fraud checks, scoring, and adverse action logging. Use when evaluating a new applicant, refreshing an expiring screening, or documenting approval/denial rationale."
+  },
+  {
+    "name": "testimonial-collector",
+    "path": "skills/testimonial-collector/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "testing",
+    "path": "skills/testing/SKILL.md",
+    "description": "|"
+  },
+  {
+    "name": "trec-contract-generator",
+    "path": "skills/trec-contract-generator/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "value-add-opportunity",
+    "path": "skills/value-add-opportunity/SKILL.md",
+    "description": "Score multifamily deals for value-add potential by blending loss-to-lease, rent premiums, capex scope, and exit spreads. Use when prioritizing business plans or presenting upside to investors."
+  },
+  {
+    "name": "value-add-planner",
+    "path": "skills/value-add-planner/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "video-script-generator",
+    "path": "skills/video-script-generator/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "voice-note-ingest",
+    "path": "skills/voice-note-ingest/SKILL.md",
+    "description": "Ingest a voice note with exact-phrasing preservation (never paraphrased). Routes content to originals/, concepts/, people/, companies/, ideas/, personal/, or voice-notes/ based on a decision tree. The user's exact words are the signal."
+  },
+  {
+    "name": "voice-to-deal",
+    "path": "skills/voice-to-deal/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "voicemail-drop-script-generator",
+    "path": "skills/voicemail-drop-script-generator/SKILL.md",
+    "description": "Generate voicemail drop scripts for real estate investor outreach campaigns. Covers 5 lead types (absentee, tax delinquent, probate, expired listing, FSBO) across 6 campaign stages (initial through follow-up 5). Each script is 25-35 seconds with a hook, value prop, and soft CTA. Multiple variations per lead type. Use before launching ringless voicemail campaigns or prepping cold call voicemail scripts."
+  },
+  {
+    "name": "webhook-transforms",
+    "path": "skills/webhook-transforms/SKILL.md",
+    "description": "|"
+  },
+  {
+    "name": "weekly-pipeline-report",
+    "path": "skills/weekly-pipeline/SKILL.md",
+    "description": "Generate investor-grade weekly pipeline updates. Use when a CRM export needs to be summarized into stage counts, conversion rates, stuck deals, and next actions."
+  },
+  {
+    "name": "weekly-review",
+    "path": "skills/weekly-review/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "wholesale-tc-automation",
+    "path": "skills/wholesale-tc-automation/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "work-order",
+    "path": "skills/work-order/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "wrap-mortgage-calculator",
+    "path": "skills/wrap-mortgage-calculator/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "wrap-note-default-workflow",
+    "path": "skills/wrap-note-default-workflow/SKILL.md",
+    "description": ""
+  },
+  {
+    "name": "wrap-payment-manager",
+    "path": "skills/wrap-payment-manager/SKILL.md",
+    "description": ""
+  }
+]

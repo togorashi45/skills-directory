@@ -1,0 +1,999 @@
+================================================================================
+RSPUR TRANSACTION COORDINATION — MEGA-CONTEXT DOCUMENT
+Compiled: 2026-03-16 | Source: TC Manual, SOPs, PRD 29, Templates, Checklists
+================================================================================
+
+This document is the single authoritative reference for RSPUR's TC operation.
+It covers every deal type, stage, checklist, SOP, template, and process
+compiled from the TC Manual (Rocking Spur Homes, LLC), all SOP documents,
+the TC Dashboard PRD, and supporting materials.
+
+================================================================================
+SECTION 1: OVERVIEW
+================================================================================
+
+Company: Rocking Spur Homes, LLC (and related entities)
+Address: 2607 Wolflin Ave. #287, Amarillo, TX 79109
+Markets: Amarillo, Lubbock, Texas Panhandle, and surrounding area
+
+LLC Entities:
+- Rocking Spur Homes, LLC — Wholesaling LLC (assignments)
+- Panhandle Home Buyer, LLC — Wholetail / Fix & Flip
+- Rocking Spur Home Sales, LLC — Wraps (seller financing)
+  * RSH will assign to another entity for purchases as needed.
+
+Investment Strategies:
+- Assignments (wholesale)
+- Fix & Flip
+- Buy & Hold
+- Wholetail
+- Wraps / Owner Finance
+- Subject To (Sub2)
+- Novation
+- Lease-to-Own
+
+CRMs: RESimpli, Google Drive
+Communication Channels: Email, Slack, Text, Asana
+Meeting Cadence:
+- 9:30 AM CST Daily Huddle (Google Meet)
+- 10:00 AM Thursday Inventory Meeting
+TC email: closings@rspur.com
+
+================================================================================
+SECTION 2: TEAM ROSTER & KEY CONTACTS
+================================================================================
+
+INTERNAL TEAM:
+- Owner: Jake McKinney | jake@rspur.com | 806-340-1345
+- Dispositions: Andrew Kieser | andrew@rspur.com | 806-641-6167
+- Transaction Coordinator: closings@rspur.com (TC inbox)
+
+TITLE COMPANIES:
+- Tiago Title
+  * Escrow Officer: Brooke Foster
+  * brooke@tiagotx.com | 972-473-0330
+- Texas Legacy Land Title
+  * Escrow Officer: Holly Wingate
+  * holly@texaslegacylandtitle.com | closings@texaslegacylandtitle.com
+  * 806-374-3386
+- American Land Title (referenced in Dispo Workfile)
+- Hub City Title (referenced in Dispo Workfile, Lubbock market)
+- Texas Title (referenced in Dispo Workfile)
+
+INSURANCE:
+- RiskWell (REI insurance)
+  * rei@riskwell.com | 469-678-8001
+  * https://www.riskwell.com/real-estate-investor-insurance/
+  * Insurance SOP: https://docs.google.com/document/d/1RwgupyUiLATy2LF_qO5Wgh6wwAID2vZqeKF_Ulzr36A
+
+SELLER FINANCING / RMLO:
+- Texas Pride Lending (RMLO for owner finance deals)
+  * Training: https://www.loom.com/share/8c41125f52074ff284f9b844ee1ecebe
+  * "Texas Pride 7 Steps to Owner Finance" PDF available
+
+NOTE SERVICING COMPANIES:
+- August REI
+- Polaris Management
+- Home Key Servicing
+
+MOBILE NOTARIES:
+- Mobile Notary of Amarillo (Amarillo, Canyon, Borger, Pampa markets)
+  * Primary: Brent Turner | (806) 556-4496 | brent@mobilenotaryama.com
+  * Secondary: Katherine Stribling (Brent's partner)
+  * Pricing: $35 basic in Amarillo (15 mi); $75/hr for photos/video/drone
+- Lubbock Mobile Notary (Lubbock market)
+  * Primary: Mozelle Martin | (806) 392-4450 | notary@usa.com
+
+BANK (NOTE SERVICING):
+- Bank of Commerce | 800 S. Polk Street, Suite 103, Amarillo, TX 79101
+  * Routing: 111308442
+  * Accounts:
+    - Panhandle Home Buyer: 1002028
+    - Rocking Spur Homes: 1010460
+    - Rocking Spur Home Sales: 1010092
+    - Personal (Jacob McKinney): 1003836
+
+PROPERTY MANAGEMENT:
+- Matthew Coble | 806-231-2651 (gas turn-ons, property access)
+
+================================================================================
+SECTION 3: DEAL TYPES
+================================================================================
+
+--- 3.1 WHOLESALE / ASSIGNMENT ---
+How it works: RSPUR purchases under contract, then assigns the contract to an
+end buyer (investor) for an assignment fee. RSPUR never takes title.
+Entity: Rocking Spur Homes, LLC
+Key docs: Assignment of Contract, original Purchase Agreement
+Title: Usually no title insurance on wholesale (end buyer handles)
+Note: Confirm with Jake if purchase price needs to be redacted on docs sent to assignee.
+
+--- 3.2 FIX & FLIP (WHOLETAIL) ---
+How it works: RSPUR purchases property, rehabs (or wholetails with minimal work),
+sells retail or to investor.
+Entity: Panhandle Home Buyer, LLC
+Key docs: TREC 1-4 Sales Contract for retail sale, Seller's Disclosure, Rehab SOW
+
+--- 3.3 BUY & HOLD ---
+How it works: RSPUR purchases and keeps as rental.
+Entity: Typically Panhandle Home Buyer, LLC
+Post-close tasks: Insurance, utilities setup, Appfolio setup, tenant onboarding
+
+--- 3.4 WRAP / SUBJECT TO (Sub2) ---
+How it works: RSPUR purchases subject to existing mortgage. Seller keeps their
+loan in place; RSPUR takes title and either services the loan or sells on a wrap.
+When sold on wrap: buyer pays RSPUR, RSPUR pays underlying loan, keeps the spread.
+Entity: Rocking Spur Home Sales, LLC
+RMLO required for new seller financing in TX (Texas Pride Lending)
+Note servicing: August REI, Polaris Management, or Home Key Servicing
+
+Wrap/Sub-2 Additional Document Checklist:
+- Purchase Agreement
+- Wrap Addendum
+- Loan info request form (for each loan)
+- HOA Addendum (if applicable)
+- Lead-Based Paint Addendum (houses 1978 or older)
+- Seller's Disclosures (if required)
+- Mortgage Statement (for each note)
+- Original Promissory Note
+- Modification notes (if loan mod was done)
+- Seller's Insurance declaration page
+- Payoff Quotes (for each note)
+- Reinstatement Quotes (if any delinquent note)
+- Note servicing docs (if using 3rd party)
+- Seller info sheet
+- Power of Attorney (POA — client needs POA for seller for post-transaction)
+- Verify: Date of Origination, Maturity Date, Original Loan Amount, PITI,
+  Interest Rate, Escrow Balance, Last Payment Posted Date, Total in Arrears
+
+--- 3.5 OWNER FINANCE / SELLER FINANCING ---
+How it works: RSPUR owns the property and sells it to a buyer on seller
+financing. Buyer pays RSPUR directly (no bank). Texas requires RMLO involvement.
+RMLO: Texas Pride Lending
+Terms structure: 10% rate typical, 30 years, no pre-payment penalty,
+  debt-to-income max 40%, taxes and insurance escrowed by note servicer,
+  closing costs (title insurance) paid by seller, loan fees due at closing.
+Post-close: Note servicing set up with August REI, Polaris, or Home Key.
+Special Clauses used (buyer protections):
+  - Right of First Refusal to Purchase Note
+  - Substitution of Collateral
+  - Transfer of Property clause (no due-on-sale trigger)
+  - Subordination clause
+
+--- 3.6 NOVATION ---
+How it works: Legal novation agreement replaces original seller's loan obligation
+with RSPUR/buyer. Lender must approve. Less common than Sub2.
+Key docs: Novation Agreement, Lender approval confirmation
+
+--- 3.7 LEASE-TO-OWN (LEASE-OPTION) ---
+How it works: Tenant-buyer leases property with option to purchase.
+Key terms: Monthly rent, option consideration, lease term, purchase option price.
+
+================================================================================
+SECTION 4: TRANSACTION STAGES (CONTRACT TO CLOSE)
+================================================================================
+
+The 7-stage workflow (RSPUR standard):
+
+STAGE 1: UNDER CONTRACT
+- Trigger: Purchase agreement signed
+- Key actions:
+  * Create property folder in Google Drive
+  * Open escrow — email all parties contact information to Title
+  * Verify exit strategy with Jake
+  * Verify assignment LLC (if wholesale)
+  * Send intro email to seller
+  * Send EMD (Earnest Money Deposit)
+  * If executing MOC (Memorandum of Contract): draft, send to Jake to sign/notarize,
+    email to Title to be recorded, mail hard copy
+  * Verify EMD received by title
+  * Email Jake to initiate funding if keeping property; verify lender
+  * Check if owner or tenant occupied → add Tenant Checklist if applicable
+  * Provide weekly updates to sellers
+  * Move to "Waiting on Title" or "Waiting on Assignment" as needed
+- For financed deals: Collect pre-approval letter, confirm financing contingency deadline
+- For wrap/Sub2: Obtain existing loan info, verify current status, execute Sub-2 agreement,
+  set up payment routing
+
+STAGE 2: TITLE ORDERED (Waiting on Title)
+- Follow up weekly with Title for Title Commitment
+- Add Title Commitment / Title Search / Title Summary to Google Drive upon receipt
+
+STAGE 3: INSPECTION (Review Title / Resolving Title)
+- Review Title commitment for issues
+- Email Jake overview of any title issues
+- Confirm with Title what's needed to clear title
+- Update clients with any update (as often as daily if needed)
+- Update sellers weekly; request information/assistance
+- Schedule and complete property inspection
+- Upload inspection report to Google Drive / Vault
+
+STAGE 4: APPRAISAL (Financed / Wrap deals only — skip for Cash/Wholesale)
+- Order appraisal with buyer's lender
+- Receive and review appraisal report
+- Confirm appraisal meets/exceeds contract price
+- For Financed deals: Receive Clear to Close letter from lender
+
+STAGE 5: CLEAR TO CLOSE
+- Confirm with Title what's needed, update task list
+- Request final settlement statement (HUD-1 / CD) from Title
+- Confirm closing date/time/location with all parties
+- Confirm end-buyer/assignee has received all docs (wholesale)
+- Verify buyer has wiring instructions and sends funds 24 hrs prior
+- Wire closing funds (confirm with Title)
+- Request HUD before close for review — only send to Jake if he is purchasing
+
+STAGE 6: CLOSING (Pending: Clear → Close)
+- Schedule seller signing OR confirm Title is scheduling
+- Schedule buyer signing (if applicable)
+- Verify with Title that buyer funds received (1 day before)
+- Request closing confirmation from attorney on day of closing
+- Sign all closing documents
+- Collect keys from seller
+- Request Final Signed Documents from Title & file in Google Drive
+- Send copy of signed HUD to client
+- Follow up with Title to ensure recorded deed received; send to Jake (1 day after)
+- For Wrap: Record Wrap Note and Deed of Trust; provide buyer with wrap payment
+  coupon/schedule
+
+STAGE 7: POST-CLOSING
+- RECORDING: Confirm deed recorded with county clerk; obtain recorded deed copy
+- INSURANCE: Bind new property insurance (if Hold/Wrap/Lease-to-Own);
+  cancel or transfer seller's insurance
+- UTILITIES: Transfer electric, gas, water to new owner (if Hold/Lease-to-Own)
+  * See Utilities SOP (Section 6)
+- KEY HANDOFF: Confirm all keys/access codes obtained; key handoff documented
+- APPFOLIO SETUP: Add property to Appfolio (if Hold); set up owner ledger;
+  onboard tenant (if occupied)
+- DOCUMENTATION: Upload final closing statement and recorded deed to Vault;
+  close out transaction file in Drive
+- If Purchasing (RSPUR keeping): Put insurance in place BEFORE purchase;
+  setup utilities; verify key transfer to project/property manager
+
+================================================================================
+SECTION 5: COMPLETE CHECKLISTS BY DEAL TYPE
+================================================================================
+
+--- UNIVERSAL NEW CONTRACT CHECKLIST ---
+[ ] Create new property folder in Properties G-Drive folder
+[ ] Open escrow and email all parties' contact information to Title
+[ ] Verify exit strategy with Jake
+[ ] Verify assignment LLC, if necessary
+[ ] Email seller intro
+[ ] Send EMD
+[ ] If executing MOC: draft, get Jake to sign/notarize, email to Title, mail hard copy
+[ ] Verify EMD received by Title
+[ ] Email Jake to initiate funding if keeping property; verify lender and process
+[ ] Verify if owner or tenant occupied → add Tenant Checklist if tenant
+[ ] Complete above → move to "Waiting on Title" or "Waiting on Assignment"
+[ ] Provide weekly updates to sellers (reset date weekly)
+
+--- WAITING ON TITLE ---
+[ ] Follow up weekly with Title for Title Commitment
+[ ] Add Title Commitment / Title Search / Title Summary to G-Drive upon receipt
+
+--- REVIEW TITLE ---
+[ ] Review Title for issues
+[ ] Email Jake overview of any Title issues
+
+--- RESOLVING TITLE ---
+[ ] Confirm with Title exactly what is needed; update list
+[ ] Update clients with any update (as often as daily if needed)
+[ ] Update sellers weekly; request information/assistance as needed
+
+--- WAITING ON ASSIGNMENT (Wholesale) ---
+[ ] Add paperwork to folder; update closing date in SalesForce
+[ ] Send end-buyer intro email
+[ ] Send Original PA (and Title paperwork) to Assignee (confirm with Jake if price needs redacting)
+[ ] Send executed assignment to Title (and to Buyer/Assignee and Client if applicable)
+
+--- PENDING: CLEARING TITLE ---
+[ ] Confirm with Title what is needed to clear title; update task list
+[ ] Update clients with any update (as often as daily if needed)
+[ ] Update sellers and buyers weekly; request information/assistance
+[ ] Once clear: change status to "Pending-Issues" or "Pending-Clear" and coordinate closings
+
+--- PENDING: ISSUES ---
+[ ] Determine issue; add tasks to clear issue
+[ ] Follow up with Title and seller/buyers
+
+--- PENDING: CLEAR ---
+[ ] Follow up with End-buyer/Assignee to confirm all docs received
+[ ] Confirm close date with Title
+[ ] Schedule seller signing OR confirm Title is scheduling
+[ ] Verify buyer has wiring instructions; sends funds 24 hours prior
+[ ] Schedule buyer signing OR confirm Title has completed
+[ ] Request HUD before close for review (send to Jake only if he is purchasing)
+[ ] Verify with Title that buyer funds received (1 day before closing)
+[ ] Request closing confirmation from attorney on day of closing
+[ ] Request Final Signed Documents from Title & file
+[ ] Send copy of signed HUD to client
+[ ] Follow up with Title for recorded deed; send to Jake (1 day after closing)
+
+--- CASH DEAL CHECKLIST ---
+Stage: UNDER CONTRACT
+[ ] Collect earnest money check / wire (TC)
+[ ] Confirm EM deposited with title company (TC)
+[ ] Order title search with title company (TC)
+[ ] Upload fully-executed purchase agreement to Vault (TC)
+[ ] Send introduction email to title officer (TC)
+
+Stage: TITLE ORDERED
+[ ] Receive preliminary title commitment (TC)
+[ ] Review title commitment for exceptions/liens (CLOSER)
+[ ] Resolve any title exceptions / curative work (CLOSER)
+
+Stage: INSPECTION
+[ ] Schedule property inspection (ACQUISITION AGENT)
+[ ] Receive inspection report (TC)
+[ ] Upload inspection report to Vault (TC)
+[ ] Negotiate repair credits or AS-IS confirmation (ACQUISITION AGENT)
+
+Stage: CLEAR TO CLOSE
+[ ] Request final settlement statement (HUD-1/CD) (TC)
+[ ] Confirm closing date/time/location with all parties (TC)
+[ ] Wire closing funds — confirm with Title (CLOSER)
+
+Stage: CLOSING
+[ ] Sign all closing documents (ACQUISITION AGENT)
+[ ] Collect keys from seller (ACQUISITION AGENT)
+[ ] Confirm deed recorded (or pending recording) (TC)
+
+Stage: POST-CLOSING
+[ ] Confirm deed recorded with county (TC)
+[ ] Transfer/bind property insurance (TC)
+[ ] Transfer utilities to new owner/tenant (TC)
+[ ] Confirm keys in possession / distributed (ACQUISITION AGENT)
+[ ] Add property to Appfolio if hold (ADMIN)
+[ ] Upload final HUD/CD to Document Vault (TC)
+
+--- FINANCED DEAL ADDITIONS ---
+Stage: UNDER CONTRACT
+[ ] Collect pre-approval letter from buyer's lender
+[ ] Confirm financing contingency deadline in contract
+
+Stage: APPRAISAL (added stage)
+[ ] Order appraisal with buyer's lender
+[ ] Receive appraisal report
+[ ] Confirm appraisal meets/exceeds contract price
+
+Stage: CLEAR TO CLOSE
+[ ] Receive Clear to Close letter from lender
+
+--- WRAP / SUBJECT-TO ADDITIONS ---
+Stage: UNDER CONTRACT
+[ ] Obtain existing loan payoff or statement
+[ ] Verify existing loan is current (no late payments)
+[ ] Execute Subject-To Agreement / Disclosure
+[ ] Set up payment routing for existing mortgage
+[ ] Loan info request form (for each loan)
+[ ] HOA Addendum (if needed)
+[ ] Lead-Based Paint Addendum (if 1978 or older)
+[ ] Seller's Disclosures (if required)
+[ ] Mortgage Statement (each note)
+[ ] Original Promissory Note
+[ ] Modification notes (if loan mod done)
+[ ] Seller's Insurance declaration page
+[ ] Payoff Quotes (each note)
+[ ] Reinstatement Quotes (each delinquent note)
+[ ] Note servicing docs
+[ ] Seller info sheet
+[ ] Power of Attorney
+[ ] Verify: Origination date, Maturity date, Original loan amt, PITI,
+    Interest rate, Escrow balance, Last payment date, Total in arrears
+
+Stage: CLOSING
+[ ] Record Wrap Note and Deed of Trust
+[ ] Provide buyer with wrap payment coupon/schedule
+
+--- NOVATION ADDITIONS ---
+Stage: UNDER CONTRACT
+[ ] Execute Novation Agreement with lender
+[ ] Confirm lender approval of novation
+[ ] Confirm novation fee / structure
+
+Stage: CLEAR TO CLOSE
+[ ] Receive lender sign-off on novation completion
+
+--- WHOLESALE / ASSIGNMENT ADDITIONS ---
+Stage: UNDER CONTRACT
+[ ] Execute Assignment of Contract with end buyer
+[ ] Collect end buyer's earnest money
+[ ] Notify title company of assignment
+
+Stage: CLEAR TO CLOSE
+[ ] Confirm assignment fee collected at closing
+
+--- TENANT/LEASE OCCUPIED CHECKLIST ---
+[ ] Confirm if tenant is vacating or staying
+[ ] Confirm if there is a Property Manager
+[ ] Obtain copy of Lease Agreement
+[ ] Obtain copy of Rent Rolls
+[ ] Verify if security deposit will be transferred
+[ ] Verify if rent should be prorated
+[ ] Confirm who's paying utilities; gather information
+[ ] Notify Title company of security deposit and rent proration
+
+--- POST-CLOSING CHECKLIST (ALL DEAL TYPES) ---
+[ ] Confirm deed recorded with county clerk (Always)
+[ ] Obtain recorded deed copy (Always)
+[ ] Bind new property insurance policy (Hold / Wrap / Lease-to-Own)
+[ ] Cancel or transfer seller's insurance (Always)
+[ ] Transfer electric service (Hold / Lease-to-Own)
+[ ] Transfer gas service (Hold / Lease-to-Own)
+[ ] Transfer water service (Hold / Lease-to-Own)
+[ ] Confirm all keys / access codes obtained (Always)
+[ ] Key handoff to buyer/tenant documented (Always)
+[ ] Create property in Appfolio (Hold)
+[ ] Set up owner ledger in Appfolio (Hold)
+[ ] Onboard tenant in Appfolio — if occupied (Hold + occupied)
+[ ] Upload final closing statement to Vault (Always)
+[ ] Upload recorded deed to Vault (Always)
+[ ] Close out transaction file in Drive (Always)
+
+--- IF PURCHASING (RSPUR KEEPING PROPERTY) ---
+[ ] Put insurance policy in place PRIOR to purchase
+    (Insurance SOP: https://docs.google.com/document/d/1RwgupyUiLATy2LF_qO5Wgh6wwAID2vZqeKF_Ulzr36A)
+[ ] Setup utilities (gas/water/electric)
+    (Utilities SOP: https://docs.google.com/document/d/1kuDRdyhH500DXzWvsHCJZ3cWus7UP8ZD5AVdQgeKIuM)
+[ ] Verify transfer of keys to project manager / property manager
+
+--- NOTE SELLING CHECKLIST (TC Workfile) ---
+PURCHASE DOCUMENTS (numbered system):
+110 - Sales Contract to Company
+115 - Assignment of Contract if needed
+120 - SOW / Rehab Estimate
+125 - Proof of EMD or Option Fee
+130 - Proof of Property Insurance
+132 - Pre-Construction Photos
+140 - Comps
+145 - Survey
+150 - Loan Application (or "cash")
+160 - Loan Approval
+165 - Draw Requests
+170 - Executed Closing File
+172 - HUD Settlement Statement
+174 - Title Commitment
+178 - Owner's Policy of Title Insurance
+195 - Recorded Deed of Trust
+196 - Recorded Warranty Deed
+197 - Seller's Disclosure Notice
+
+SALE DOCUMENTS (numbered system):
+210 - PSA Buyer TREC Agreement
+212 - Title Commitment
+215 - Sellers Disclosure
+216 - LBP (if not in seller's disclosure)
+220 - RMLO Package
+225 - RMLO Invoice
+227 - Homeowner Warranty Invoice (AHS)
+230 - Executed Closing File
+235 - Note Servicing Package
+240 - Proof of Buyer Insurance (HOI)
+247 - Warranty Deed
+250 - Recorded Deed of Trust
+260 - Promissory Note — 1st Lien
+270 - Promissory Note — 2nd Lien
+280 - Final Pictures
+290 - Seller Financing Addendum
+291 - Buyer's ID
+292 - Marketing Invoice
+Note Payoff Letter
+
+================================================================================
+SECTION 6: STANDARD OPERATING PROCEDURES (SOPs)
+================================================================================
+
+--- SOP: OPENING ESCROW ---
+Email subject: "Please Open Escrow: {{transaction name}}"
+Email body must include:
+- Address
+- Seller (name, address, phone, email) — all sellers listed
+- Buyer (name, address, phone, email) — all buyers listed
+- Purchase Price
+- Close of Escrow
+- Other Important Information (COE, EMD amount/deadline, lease if tenant, etc.)
+Always CC: jake@rspur.com and closings@rspur.com on all communications.
+
+--- SOP: FILLING OUT TREC 1-4 CONTRACT ---
+Use TREC 1-4 when SELLING a property (not when purchasing from seller — use wholesale contract for that).
+1. Login to DocuSign (jake@rspur.com)
+2. Go to Templates → choose "Sales Contract Short Form 2"
+3. Add signers in signing order (delete duplicate Buyer/Seller if only one)
+4. Fill in details:
+   - Legal description from CAD
+   - Property details and buyer info from SalesForce
+5. For a sale, a TREC Seller's Disclosure must also be completed (in DocuSign templates)
+DocuSign training video: https://drive.google.com/file/d/1aelyjuIJGNwJIx7HzajWMumStGKcoGzx/view
+
+--- SOP: MOBILE NOTARY REQUESTS ---
+Use for: Notarized document signings, property photos/video/drone, property showings for investors.
+Audience: TC, Dispositions
+
+Step 1: Call Mobile Notary to discuss project
+  - Availability & deadline (within 48 hours ideally)
+  - Property condition (vacant or occupied)
+    * If vacant: provide lockbox code
+    * If occupied: coordinate availability with tenant/owner
+
+Step 2: Confirm details via email — include:
+  - Links to Google Drive for 3rd Party Uploads
+  - Attachment: Photo Checklist for Mobile Notary
+  - Attachment: Inspection Checklist
+  
+Sample email format:
+  Subject: Photo/Video/Drone Request: [Full Address]
+  Body: Address, notes (vacant/occupied, lockbox code), requested items
+  (photos per checklist, exterior video, interior walkthrough video, ~30s drone footage)
+  Include Google Drive upload link.
+
+Step 3: Create new subfolder in Google Drive for 3rd Party Uploads
+  - Title with full property address
+
+Step 4: Verify documents/photos/videos in correct folder once complete
+
+Step 5: Copy folder → paste into Google Drive for Internal Property Photos
+
+Step 6: Inform Dispositions that files are available for marketing
+
+--- SOP: UTILITIES (NEW PURCHASE) ---
+Every time RSPUR purchases: add gas, water, electricity to account.
+Every time RSPUR sells: remove from account.
+Federal Tax ID: 834664675
+
+XCEL ENERGY (electricity — Amarillo/Lubbock/CO):
+  (800) 895-4999
+  Account: 54-0012962892-1
+  https://www.xcelenergy.com
+  Login: togorashi / aeneas45
+
+ATMOS ENERGY (gas — Amarillo area):
+  888-286-6700
+  Business Partner: 2003004847
+  https://www.atmosenergy.com
+  Login: phb20 / Aeneas45
+  Note: May require someone on-site to turn on gas → Matthew Coble (806-231-2651)
+
+CITY OF AMARILLO WATER:
+  806-378-3030 | waterbill@amarillo.gov
+  Customer: 20319204
+  https://cityofamarillo.munisselfservice.com
+  Login: phb1 / Homeontherange#9
+
+CITY OF CANYON WATER:
+  806-655-5003 | Sarah Jusiak: sjusiak@canyontx.com
+  https://www.municipalonlinepayments.com/canyontx
+  Login: jake@rspur.com / aeneas45
+
+CITY OF PAMPA WATER:
+  (806) 669-5810 | Joe Palma (supervisor): jpalma@cityofpampa.org
+  https://1.municipal.cc/PampaTX/Webportal/
+
+CITY OF BORGER WATER:
+  (806) 273-0918
+  https://www.municipalonlinepayments.com/borgertx
+  Account: 12-0510-07
+
+TEXAS GAS SERVICE (Borger):
+  (806) 595-0218
+  https://www.texasgasservice.com/login
+
+DUMAS WATER:
+  (806) 935-4101
+  https://www.municipalonlinepayments.com/dumastx
+  Login: jake@rspur.com / Homeontherange#5
+
+CITY OF LUBBOCK (electric/water):
+  https://my.cityoflubbockutilities.com
+  Login: mckinneyjs / 5V5%kegw5ri3
+
+LUBBOCK SOUTH PLAINS ELECTRIC CO-OP:
+  https://billing.southplainselectric.com
+  Login: 990045001 / Homeonther
+
+COLORADO (JOHNSTOWN):
+  - United Power Electric
+  - Johnstown City Water
+  - Xcel Energy Gas
+
+--- SOP: INSURANCE (NEW PURCHASE) ---
+Reference: https://docs.google.com/document/d/1RwgupyUiLATy2LF_qO5Wgh6wwAID2vZqeKF_Ulzr36A
+Provider: RiskWell | rei@riskwell.com | 469-678-8001
+Rule: Insurance must be in place BEFORE closing / purchase date.
+
+--- SOP: CANCELING A CONTRACT ---
+1. Email to cancel — CC: acquisitions, dispositions, title company, and Jake
+2. Send EMD Release form if necessary
+
+--- SOP: SELLER FINANCING PROCESS ---
+1. Send Seller Financing Buyer Template Email (lays out terms)
+2. Collect buyer application via Texas Pride Lending (RMLO)
+3. Texas Pride handles: financial documents, proof of income, DTI check
+4. Confirm: Purchase Price, Down Payment, Rate/Terms, Monthly Payment,
+   Loan Fees, Taxes/Insurance escrow, DTI ≤ 40%
+5. Execute purchase agreement with Seller Financing Addendum
+6. Include Special Clauses (see Section 8)
+7. Set up Note Servicing with August REI, Polaris, or Home Key
+8. At closing: promissory note executed, deed of trust recorded
+
+--- SOP: WEEKLY UPDATES ---
+Send weekly update to ALL sellers while deal is active. Reset date weekly.
+Communicate any issues as often as daily if needed.
+Send to buyers/assignees any pertinent updates.
+
+================================================================================
+SECTION 7: EMAIL TEMPLATES
+================================================================================
+
+--- OPENING ESCROW EMAIL ---
+Subject: Please Open Escrow: {{transaction name}}
+Body:
+Good Morning / Afternoon!
+Please open escrow for the following property. Contract and other relevant documents attached.
+Address: [address]
+Seller: [name] | [address] | [phone/email]
+Seller 2: [name] | [address] | [phone/email] (if applicable)
+Buyer: [name] | [address] | [phone/email]
+Buyer 2: [name] | [address] | [phone/email] (if applicable)
+Purchase Price: $[amount]
+Close of Escrow: [date]
+Other Important Information: [COE, EMD amount/deadline, lease info, etc.]
+*Please include jake@rspur.com and closings@rspur.com on all communications for this file. Thank you!
+
+--- SELLER INTRO EMAIL (A-B) ---
+Subject: Upcoming Closing for: {{transaction name}}
+Body:
+Dear [Seller],
+Congratulations! We have received the signed Agreement from you regarding the sale of your property located at [Property Address].
+We appreciate the opportunity to have earned your business and look forward to working with you!
+
+What to expect next:
+You will be contacted by [Title Company] to prepare for closing on [closing date].
+[Title Officer Name] | [Title Company] | [Phone] | [Email]
+
+Our team will follow up to schedule any inspections and/or final walk-through prior to closing.
+You will hear from our team on a weekly basis to update you on the status of your closing.
+
+[Transaction Coordinator Name]
+closings@rspur.com
+[phone]
+
+Sincerely,
+The Rocking Spur Homes Transaction Team
+
+--- BUYER INTRO EMAIL (Assignment/Wholesale) ---
+Subject: Upcoming Closing for: {{transaction name}}
+Body:
+Dear [Buyer],
+Congratulations! We have received the signed Agreement from you regarding the purchase of our property at [Property Address].
+
+Our closing Title Company is [Title Company]. Please submit EMD of $[amount] per wiring instructions attached.
+[Title Officer] | [Title Company] | [Phone] | [Email]
+
+Your Transaction Coordinator is:
+[TC Name] | closings@rspur.com | [phone]
+
+Sincerely,
+The Rocking Spur Homes Transaction Team
+
+--- OWNER FINANCE BUYER INTRO EMAIL ---
+Subject: [Property Address] — Owner Finance Details
+Body:
+Dear [Buyer],
+Thank you for your interest in purchasing [Property Address]!
+
+New Texas lending laws require completion of an application via a third party (Texas Pride Lending).
+They handle financial documents and proof of income. We focus on income, not just credit scores.
+
+Loan Details:
+- Purchase Price: $[amount]
+- Down Payment: [%] or $[amount]
+- Rate/Terms: [X]% for 30 years (no pre-payment penalty; re-finance any time)
+- Monthly Payment: ~$[amount] (confirmed by Texas Pride)
+- Loan Fees: $[amount] due at closing
+- Taxes & Insurance: 2 months upfront, escrowed monthly
+- Closing Costs: Title insurance + fees paid by Seller
+- DTI Maximum: 40%
+
+If you have the income to qualify, next step is a contract and application.
+
+[Jake McKinney / TC Name]
+jake@rspur.com | 806-450-2590
+
+--- TC INTRODUCTION SCRIPT ---
+(Referenced but not fully documented in TC Manual — script exists for intro calls)
+
+--- CANCELED CONTRACT EMAIL ---
+(Referenced but not fully documented — email to cancel, CC acquisitions, dispositions, Title, Jake)
+
+================================================================================
+SECTION 8: SPECIAL PROCESSES
+================================================================================
+
+--- SELLER FINANCING SPECIAL CLAUSES (for buyer's note) ---
+
+RIGHT OF FIRST REFUSAL TO PURCHASE NOTE:
+Lender (RSPUR) grants Borrower right of first refusal if RSPUR receives a bona fide
+offer to sell the note. RSPUR must give 15 days written notice with copy of offer
+before completing sale.
+
+SUBSTITUTION OF COLLATERAL:
+Lender agrees to allow Borrower to substitute collateral (property) with another
+property of equal or greater equity. Lender will execute necessary documents timely.
+Title company holds collateral until like property secured.
+
+TRANSFER OF PROPERTY:
+If all or any part of the property is sold or transferred, Lender may NOT require
+immediate payment in full (no due-on-sale trigger for borrower).
+
+SUBORDINATION:
+Lender agrees to subordinate note/DOT to future financing if Borrower maintains
+same equity protection. Lender executes necessary paperwork timely.
+
+--- NOTE SELLING PROCESS ---
+(Under Construction as of TC Manual)
+Banking info documented for all entity accounts.
+Reference: Note Selling Checklist in Section 5 (document numbers 260, 270 for notes).
+
+--- NOVATION PROCESS ---
+- Execute Novation Agreement with lender
+- Get lender approval before proceeding
+- Confirm fee structure
+- Obtain sign-off on completion at CTC
+
+--- PROPERTY PHOTOS PROCESS ---
+For virtual home selling / marketing:
+- 100+ photos preferred
+- Photo close-ups of anything needing repair
+- Wide angles from corners
+- Phone parallel to ground
+- No people in shots
+Required shots: Furnace, Hot Water Tank, Electrical Panel, All basement walls,
+Outside angles (2+), Living/Dining (2), Kitchen (3), Hallways (2), Bedrooms,
+Master Bath, All bathrooms, Laundry, Garage (front/back), Water Heater,
+HVAC (inside/outside), Backyard (both directions), Each side of exterior,
+Porch, Pool/Equipment (if applicable), Roof closeups, All items needing repair.
+
+================================================================================
+SECTION 9: ROLES & RESPONSIBILITIES
+================================================================================
+
+TRANSACTION COORDINATOR (TC) — closings@rspur.com
+Primary responsibilities:
+- Manage ALL communication with title companies
+- Open and track escrow
+- Send seller/buyer intro emails
+- Follow up with Title weekly for commitment
+- Review title for issues; email Jake with overview
+- Provide weekly seller updates
+- Track EMD and option fee deadlines
+- Upload all documents to Google Drive / Vault
+- Request and review HUD/closing statement
+- Follow up post-closing: deed recording, insurance, utilities
+- Maintain accurate deal tracking in SalesForce/RESimpli
+
+ACQUISITION AGENT
+- Execute and negotiate purchase contracts
+- Schedule and attend property inspections
+- Negotiate repair credits or AS-IS confirmation
+- Sign closing documents
+- Collect keys from seller
+- Coordinate end-buyer showings (with Dispositions)
+
+CLOSER / TITLE LIAISON
+- Review title commitment for exceptions and liens
+- Resolve title exceptions / curative title work
+- Wire closing funds (confirm with Title)
+- Coordinate final funding
+
+DISPOSITIONS (Andrew Kieser)
+- Marketing properties to end buyers
+- Coordinate investor showings via mobile notary
+- Receive marketing materials (photos/videos) from TC
+- Manage end-buyer relationships
+
+JAKE McKINNEY (Owner)
+- Set exit strategy on every deal
+- Approve any funding decisions
+- Review HUD on purchases
+- Final authority on title issues
+- Sign and notarize MOC when needed
+- All decisions outside normal TC scope
+
+================================================================================
+SECTION 10: DOCUMENT NUMBERING SYSTEM
+================================================================================
+
+RSPUR uses a numbered document system for the TC Workfile (Dispo Spreadsheet).
+Documents are tracked against each transaction with x (received) / n/a / blank.
+
+PURCHASE SIDE (100s):
+110 - Sales Contract to Company
+115 - Assignment of Contract
+120 - SOW / Rehab Estimate
+125 - Proof of EMD or Option Fee
+130 - Proof of Property Insurance
+132 - Pre-Construction Photos
+140 - Comps
+145 - Survey
+150 - Loan Application
+160 - Loan Approval
+165 - Draw Requests
+170 - Executed Closing File
+172 - HUD Settlement Statement
+174 - Title Commitment
+178 - Owner's Policy of Title Insurance
+195 - Recorded Deed of Trust
+196 - Recorded Warranty Deed
+197 - Seller's Disclosure Notice
+
+SALE SIDE (200s):
+210 - PSA Buyer TREC Agreement
+212 - Title Commitment
+215 - Sellers Disclosure
+216 - LBP (Lead-Based Paint, if not in seller's disclosure)
+220 - RMLO Package
+225 - RMLO Invoice
+227 - Homeowner Warranty Invoice (AHS)
+230 - Executed Closing File
+235 - Note Servicing Package
+240 - Proof of Buyer Insurance (HOI)
+247 - Warranty Deed
+250 - Recorded Deed of Trust
+260 - Promissory Note — 1st Lien
+270 - Promissory Note — 2nd Lien
+280 - Final Pictures
+290 - Seller Financing Addendum
+291 - Buyer's ID
+292 - Marketing Invoice
+--- Note Payoff Letter
+
+================================================================================
+SECTION 11: TEXAS-SPECIFIC NOTES
+================================================================================
+
+TREC (TEXAS REAL ESTATE COMMISSION):
+- TREC 1-4 Family Residential Contract is the standard form for retail sales in TX
+- Use TREC 1-4 ONLY when SELLING; use wholesale contract when PURCHASING from seller
+- TREC Seller's Disclosure Notice is required on retail sales (in DocuSign templates)
+- Texas requires RMLO involvement for seller-financed transactions (SB 376)
+  * Use Texas Pride Lending as the RMLO for all owner-finance transactions
+  * This applies to 3+ seller-financed transactions per year per TX Finance Code
+
+TEXAS NON-DISCLOSURE STATE:
+- Texas is a non-disclosure state for sales prices
+- This does not appear directly in TC Manual but is relevant when pulling comps
+- Title companies and CAD are primary references for property data
+
+LEAD-BASED PAINT:
+- Required addendum for ANY property built 1978 or earlier
+- Track by year of construction on each deal
+
+EARNEST MONEY:
+- In TX, EMD does not have to go to title company immediately (often 3-5 business days)
+- Verify specific deadlines per contract
+
+OPTION FEE:
+- Texas-specific "option period" — buyer pays option fee for unrestricted right to terminate
+- Option fee is typically $100–$500, due within 3 days of effective date
+- Must be delivered to SELLER (not title company) to be valid
+
+HOA ADDENDUM:
+- Required if property has HOA — add to contract package
+
+DUE-ON-SALE CLAUSE:
+- Standard mortgages have due-on-sale clauses
+- Special clauses used in seller-financing notes protect against triggering due-on-sale
+- Power of Attorney obtained from seller for post-transaction management in Sub2 deals
+
+DODD-FRANK / TX FINANCE CODE:
+- Owner-financed transactions limited to 3 per year without RMLO involvement
+- RSPUR uses Texas Pride Lending to stay compliant
+
+================================================================================
+SECTION 12: TC DASHBOARD (PRD 29) — DIGITAL SYSTEM REFERENCE
+================================================================================
+
+RSPUR is building a TC Dashboard (PRD 29) in their operations portal. This is the
+digital system that will replace the current Notion-based TC Manual workflow.
+
+System: Next.js 14 / Prisma / PostgreSQL / Tailwind / shadcn/ui
+Route: /portal/transactions
+Auth: RBAC (admin, operator, viewer)
+
+Deal Types in System:
+- CASH
+- FINANCED
+- WRAP_SUBJECT_TO
+- NOVATION
+- WHOLESALE_ASSIGNMENT
+
+Stages in System (7 stages):
+1. UNDER_CONTRACT
+2. TITLE_ORDERED
+3. INSPECTION
+4. APPRAISAL (skipped for Cash/Wholesale)
+5. CLEAR_TO_CLOSE
+6. CLOSING
+7. POST_CLOSING → ARCHIVED
+
+Disposition Types:
+- WHOLESALE, WRAP, LEASE_TO_OWN, NOVATION, RETAIL, HOLD
+
+Key Features:
+- Kanban board view + table view
+- Per-deal type checklist templates stamped at transaction creation
+- Deadline alerts (3-day warnings on inspection, financing, closing dates)
+- Activity log on every transaction
+- Document linking via Document Vault
+- My Tasks personal view
+- Integration with Deal Pipeline (PRD 28), Appfolio (PRD 15), Automation Engine (PRD 27)
+- Agent/AI API endpoints at /api/transactions/agent/
+
+================================================================================
+SECTION 13: ONBOARDING & TRAINING RESOURCES
+================================================================================
+
+TC Onboarding Schedule:
+- Days 1-2: System setup (email, Slack, SalesForce/SMRTphone, DocuSign, G-Suite)
+- Day 2: Read TC Process doc; review closings@rspur.com email history
+- Days 3-5: SubTo TC Training videos (subtocourse.com); TC call videos
+- Day 4+: Admin duties training (Zoom with Jake)
+- Day 5: Review week; set plan
+
+Systems TC Must Master:
+1. Google Workspace (Gmail — closings@rspur.com, Google Drive)
+2. Slack (team communication)
+3. SalesForce (LeftMain CRM) — track deals, contact info
+4. SMRTphone (calling/texting via SalesForce)
+5. DocuSign — templates, sending for signatures
+6. Asana — task tracking, checklists
+7. RESimpli
+
+Office Hours: 9:00 AM – 5:30 PM CST (title company hours)
+Daily Huddle: 9:30 AM CST
+
+================================================================================
+SECTION 14: QUICK REFERENCE — PROCESS DECISION TREE
+================================================================================
+
+WHEN A NEW CONTRACT COMES IN:
+Q: What's the exit strategy?
+  → Assignment/Wholesale: Go to Waiting on Assignment workflow
+  → RSPUR Purchasing (any strategy): Go to New Contract workflow
+
+Q: Is there a tenant?
+  → Yes: Add Tenant Checklist items immediately
+  → No: Continue standard checklist
+
+Q: What type of financing?
+  → Cash purchase: Standard Cash Checklist (skip APPRAISAL stage)
+  → Financed: Add Financed additions (APPRAISAL stage included)
+  → Wrap/Sub2: Add Wrap checklist + get all loan docs immediately
+  → Owner Finance selling: RMLO required, Texas Pride Lending, Special Clauses needed
+  → Novation: Add Novation checklist
+
+WHEN SELLING TO OWNER-FINANCE BUYER:
+→ Send Seller Financing Buyer Template Email first
+→ Texas Pride Lending handles buyer application
+→ After qualification: execute PSA with TREC 1-4 + Seller Financing Addendum
+→ Include Special Clauses in promissory note
+→ At closing: execute Promissory Note, Deed of Trust, RMLO package
+→ Post-closing: Set up Note Servicing (August REI / Polaris / Home Key)
+
+WHEN ORDERING UTILITIES (RSPUR KEEPING PROPERTY):
+→ Insurance FIRST (before closing)
+→ Xcel Energy (electric), Atmos/Texas Gas (gas), City Water (per market)
+→ Contact Matthew Coble for gas turn-on appointments if needed
+
+WHEN CANCELING A CONTRACT:
+→ Email to cancel; CC acquisitions + dispositions + title + Jake
+→ EMD Release form if applicable
+
+================================================================================
+END OF TC MEGA-CONTEXT DOCUMENT
+Compiled from: TC Manual (Rocking Spur Homes LLC), SOPs (Mobile Notary,
+Utilities, TREC, Seller Financing, Note Selling), TC Onboarding Schedule,
+TC Workfile v2/Dispo Spreadsheet, PRD 29 (TC Dashboard), Special Clauses
+Seller Financing, Buyer Email Templates, Photo Checklist, Closing Instructions.
+================================================================================

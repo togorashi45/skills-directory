@@ -1,0 +1,29 @@
+Subject: Next Steps - Backend Developer Position at RE Reset
+
+Hi {name},
+
+Thank you for applying for the Backend Developer position at RE Reset! 
+
+We've reviewed your application and are impressed with your background. Your experience aligns well with what we're looking for, and we'd love to move forward with the next step.
+
+**Next Steps:**
+Please schedule a 30-minute interview at your earliest convenience using this link:
+{calendar_link}
+
+**What to expect:**
+- Discussion of your backend development experience
+- Overview of RE Reset 2.0 and the role
+- Technical discussion and problem-solving
+- Q&A about the team, project, and expectations
+
+**About the Role:**
+This is a backend developer position working on RE Reset 2.0, our real estate technology platform. You'll be working with APIs, integrations, and helping build scalable backend systems.
+
+If you have any questions before the interview, feel free to reply to this email.
+
+Looking forward to speaking with you!
+
+Best,
+Jake Spurlock
+Founder, RE Reset
+jake@rspur.com

@@ -1,0 +1,41 @@
+{
+  "role": "Job Title Here",
+  "description": "Brief description of the role and what you're looking for",
+  "required": [
+    {
+      "keyword": "required_skill_1",
+      "weight": 10,
+      "aliases": ["alt_name_1", "synonym_1"]
+    },
+    {
+      "keyword": "required_skill_2",
+      "weight": 8,
+      "aliases": ["alt_name_2"]
+    }
+  ],
+  "preferred": [
+    {
+      "keyword": "preferred_skill_1",
+      "weight": 5,
+      "aliases": ["alt_preferred_1"]
+    },
+    {
+      "keyword": "preferred_skill_2",
+      "weight": 4,
+      "aliases": []
+    }
+  ],
+  "nice_to_have": [
+    {
+      "keyword": "nice_skill_1",
+      "weight": 2,
+      "aliases": ["bonus_skill_1"]
+    }
+  ],
+  "thresholds": {
+    "auto_yes": 28,
+    "review": 18,
+    "auto_no": 10
+  },
+  "notes": "Additional notes about the role, team, or screening considerations"
+}

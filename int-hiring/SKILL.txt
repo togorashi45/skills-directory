@@ -1,0 +1,227 @@
+# HIRING SKILL
+
+**Automated hiring workflow for OpenClaw.**
+
+Detects job applications via email, extracts resumes, screens candidates against role criteria, stores in Google Drive, creates ClickUp tasks, and sends automated responses.
+
+## Capabilities
+
+1. **Application Detection** - Monitors email for job applications
+2. **Resume Extraction** - Pulls resume/CV from email attachments (PDF, DOCX, TXT)
+3. **Qualification Screening** - Scores candidates against role-specific criteria
+4. **Google Drive Storage** - Organizes resumes by date and candidate name
+5. **ClickUp Integration** - Creates hiring funnel tasks with candidate details
+6. **Auto-Response** - Sends templated emails based on qualification status
+7. **Interview Scheduling** - Sends calendar links to qualified candidates
+
+## Workflow
+
+```
+Email Received
+    ↓
+Application Detected?
+    ↓ YES
+Extract Resume + Contact Info
+    ↓
+Screen Against Role Criteria
+    ↓
+Calculate Score → Status (Auto-Yes / Review / Auto-No)
+    ↓
+Save Resume to Drive
+    ↓
+Create ClickUp Task
+    ↓
+Send Auto-Response (status-based)
+```
+
+## Files
+
+```
+skills/hiring/
+├── SKILL.md                        # This file
+├── README.md                       # Quick start guide
+├── scripts/
+│   ├── process_application.py      # Main orchestrator
+│   ├── screen_resume.py            # Screening logic
+│   ├── extract_resume.py           # Resume text extraction
+│   └── send_response.py            # Email response sender
+├── criteria/
+│   ├── backend_dev.json            # Backend developer criteria
+│   └── template.json               # Template for new roles
+└── templates/
+    ├── auto_yes.txt                # Qualified candidate email
+    ├── review.txt                  # Needs review email
+    └── auto_no.txt                 # Not qualified email
+```
+
+## Role Criteria Format
+
+Each role has a JSON file in `criteria/` defining:
+
+```json
+{
+  "role": "Backend Developer",
+  "required": [
+    {"keyword": "backend", "weight": 10, "aliases": ["server-side", "API"]},
+    {"keyword": "full-stack", "weight": 8, "aliases": ["fullstack", "full stack"]}
+  ],
+  "preferred": [
+    {"keyword": "Python", "weight": 5, "aliases": ["py", "django", "flask"]},
+    {"keyword": "Node.js", "weight": 5, "aliases": ["nodejs", "express", "nest"]},
+    {"keyword": "CSU", "weight": 3, "aliases": ["Cleveland State", "CSU student"]}
+  ],
+  "nice_to_have": [
+    {"keyword": "AI/ML", "weight": 2, "aliases": ["machine learning", "artificial intelligence"]},
+    {"keyword": "API integration", "weight": 2, "aliases": ["REST", "GraphQL", "API"]}
+  ],
+  "thresholds": {
+    "auto_yes": 25,
+    "review": 15,
+    "auto_no": 0
+  }
+}
+```
+
+## Scoring System
+
+- **Required skills**: 8-10 points each
+- **Preferred skills**: 3-5 points each
+- **Nice-to-have skills**: 1-2 points each
+
+**Status Assignment:**
+- Score ≥ auto_yes → **Auto-Yes** (send interview invite immediately)
+- auto_no < Score < auto_yes → **Review** (human review needed)
+- Score ≤ auto_no → **Auto-No** (polite rejection)
+
+## Google Drive Structure
+
+```
+Rspur Team/
+└── Hiring/
+    └── Applicants/
+        └── 2026-02-27_Backend_Dev/
+            ├── John_Doe_Resume.pdf
+            ├── Jane_Smith_Resume.pdf
+            └── ...
+```
+
+Organized by: `YYYY-MM-DD_Role/Candidate_Name_Resume.ext`
+
+## ClickUp Integration
+
+**List:** Hiring Funnel (create if doesn't exist)
+**Statuses:** Applied → Screening → Interview → Offer → Hired / Rejected
+
+**Task Fields:**
+- **Name:** Candidate Name - Role
+- **Description:** 
+  - Contact: email, phone
+  - Applied: date
+  - Resume: Drive link
+  - Score: X/40 (status)
+  - Notes: Screening highlights
+- **Status:** "Screening" initially
+- **Priority:** Based on score (high/normal/low)
+- **Tags:** role, auto-yes/review/auto-no
+
+## Email Templates
+
+### Auto-Yes (`templates/auto_yes.txt`)
+Subject: `Next Steps - {role} at RE Reset`
+
+Qualified candidates receive:
+- Congratulations on passing initial screening
+- Calendar link for interview
+- What to expect next
+
+### Review (`templates/review.txt`)
+Subject: `Application Received - {role} at RE Reset`
+
+Borderline candidates receive:
+- Acknowledgment of application
+- "We're reviewing and will respond within X days"
+- Thank you
+
+### Auto-No (`templates/auto_no.txt`)
+Subject: `Application Update - {role} at RE Reset`
+
+Unqualified candidates receive:
+- Polite rejection
+- Encouragement to apply for future roles
+- Thank you for interest
+
+## Usage
+
+### Manual Processing
+
+```bash
+# Process a single application email
+python3 skills/hiring/scripts/process_application.py \
+  --email-id "18d4a2c8f3b9e1a7" \
+  --role "backend_dev"
+
+# Screen a resume file directly
+python3 skills/hiring/scripts/screen_resume.py \
+  --resume path/to/resume.pdf \
+  --criteria skills/hiring/criteria/backend_dev.json
+```
+
+### Automated (Heartbeat/Cron)
+
+Add to `HEARTBEAT.md`:
+
+```markdown
+## Check for Job Applications
+Every 4 hours, check jake@rspur.com inbox for:
+- Subject contains: "application", "applying for", "job"
+- Body mentions: "resume", "CV", "attached"
+
+Run: python3 skills/hiring/scripts/process_application.py --auto-scan
+```
+
+Or via cron (every 4h):
+```bash
+0 */4 * * * cd /root/.openclaw/workspace && python3 skills/hiring/scripts/process_application.py --auto-scan
+```
+
+### Agent Command
+
+When you receive a hiring-related email, run:
+
+```python
+# In agent session
+result = exec("python3 skills/hiring/scripts/process_application.py --email-id <id> --role backend_dev")
+# Review the output, send response if needed
+```
+
+## Configuration
+
+Environment variables (add to `.env` or export):
+
+```bash
+HIRING_EMAIL=jake@rspur.com
+HIRING_DRIVE_FOLDER_ID=<create_folder_id>
+CLICKUP_HIRING_LIST_ID=<create_list_id>
+CALENDAR_LINK=https://calendly.com/jake-rspur/interview
+```
+
+## Setup Checklist
+
+- [ ] Create Google Drive folder: Rspur Team → Hiring → Applicants
+- [ ] Create ClickUp list: "Hiring Funnel" in RSPUR workspace
+- [ ] Configure role criteria in `criteria/backend_dev.json`
+- [ ] Customize email templates with calendar link
+- [ ] Test with sample resume
+- [ ] Add to heartbeat or cron for automation
+
+## Extending for New Roles
+
+1. Copy `criteria/template.json` → `criteria/new_role.json`
+2. Define required/preferred/nice-to-have skills
+3. Set score thresholds
+4. Optionally customize email templates
+5. Run with `--role new_role`
+
+---
+
+**Ready to deploy.** Start with manual processing, then automate once validated.
